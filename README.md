@@ -37,17 +37,17 @@ The four third-party training corpora are public datasets and are linked here ra
 | corpus (paper name) | source | reference |
 |---|---|---|
 | security-gym-v4 | Hugging Face `j-klawson/security-gym-v4`; full release on Zenodo | Lawson, K. (2026). Security-Gym Dataset v4.1. Zenodo. doi:10.5281/zenodo.21763493 |
-| AIT-LDS | Zenodo, AIT Log Data Set V2.1 | Landauer, M., Skopik, F., Frank, M., Hotwagner, W., Wurzenberger, M., Rauber, A. (2026). doi:10.5281/zenodo.19483937; testbed paper: Landauer et al., IEEE Trans. Reliability 70(1):402–415, 2021 |
-| linux-apt-2024 | Mendeley Data / Zenodo | Karim, S. S., Afzal, M., Iqbal, W., Abri, D. A. (2024). Data in Brief 54:110290; doi:10.5281/zenodo.10685642 |
+| AIT-LDS | Zenodo, AIT Log Data Set V2.1 | Landauer, M., Skopik, F., Frank, M., Hotwagner, W., Wurzenberger, M., Rauber, A. (2026). doi:10.5281/zenodo.19483937; testbed paper: Landauer et al., IEEE Trans. Reliability 70(1):402–415, 2021, doi:10.1109/TR.2020.3031317 |
+| linux-apt-2024 | Mendeley Data / Zenodo | Karim, S. S., Afzal, M., Iqbal, W., Abri, D. A. (2024). Data in Brief 54:110290, doi:10.1016/j.dib.2024.110290; data doi:10.5281/zenodo.10685642 |
 | soc-alert-attack | Hugging Face `alirezaaminzadeh/soc-alert-attack-dataset` (Apache-2.0, no accompanying paper) | https://huggingface.co/datasets/alirezaaminzadeh/soc-alert-attack-dataset |
 
 Per-corpus preparation (windowing, typed-question conversion, deduplication, SHA-256 manifests) is `evaluation/pack_suite.py`; the frozen manifests are under `suites/`.
 
 ## Citation
 
-X. Xiong, J. Huang, Z. Wei, Y. Wang, and L. Niu, "ORACLE: Calibrated Parallel Decision Models for Local Alert Triage and Response Action Recommendation," 2026. doi: 10.5281/zenodo.23092472.
+X. Xiong, J. Huang, Z. Wei, Y. Wang, and L. Niu, "ORACLE: Calibrated Parallel Decision Models for Local Alert Triage and Response Action Recommendation," 2026. Concept doi: 10.5281/zenodo.23092471.
 
-Preprint: https://zenodo.org/record/23092472 (CC BY-SA 4.0).
+Preprint record (v1): https://zenodo.org/record/23092472; the concept doi https://doi.org/10.5281/zenodo.23092471 always resolves to the latest version (CC BY-SA 4.0).
 
 ## Supplementary evaluation: baseline dev re-run (unified convention)
 
