@@ -7,7 +7,7 @@ Code and data for the paper *"ORACLE: Offense detection with Reasoned Alert tria
 
 ## Repository layout
 
-- `oracle-pipeline/` — reference implementation of the full inference pipeline: state construction (Drain3 templating, key-line extraction), Tier-0 rules, light/heavy PDM tiers, per-question confidence gating, append-only audit log, and the Tier-3 browser console (bilingual). Live-range evidence for the paper's deployment section: the append-only audit log `oracle-pipeline/logs/audit.jsonl` (2026-09-28 to 2026-11-18), `oracle-pipeline/online.log`, and the operator decision snapshots `oracle-pipeline/ui/decisions/live-target-*.json`; the live window register is `evaluation/table-3-end-to-end-sec7/live_windows.json`.
+- `oracle-pipeline/` — reference implementation of the full inference pipeline: state construction (Drain3 templating, key-line extraction), Tier-0 rules, light/heavy PDM tiers, per-question confidence gating, append-only audit log, and the Tier-3 browser console (bilingual). Live-range evidence for the paper's deployment section: the append-only audit log `oracle-pipeline/logs/audit.jsonl` (2026-09-28 to 2026-11-18), `oracle-pipeline/online.log`, and the operator decision snapshots `oracle-pipeline/ui/decisions/live-target-*.json`; the live window register is `evaluation/table-3-end-to-end-sec7/live_windows.json`. This directory is the `oracle-pipeline-v0.1` of the paper (git tag `oracle-pipeline-v0.1`).
 - `suites/` — frozen oracle suite manifest (SHA-256 pinned partitions and provenance).
 - `evaluation/` — evaluation and calibration harness: the unified baseline runner, the four-task evaluator, suite packing (typed-question conversion), and the fitted-temperature (Method A) calibration script. The harness is laid out one directory per paper table/figure, and `evaluation/INDEX.md` lists every first-hand artifact with its role: the appendix tables A–F (calibration arms, certified bound, laya gate replay, cam-lds per-class recall, gain curve, end-to-end and live-range configuration, configuration sensitivity, adversarial probe and option order), the §6.2 ModernBERT control, the Verdict-151M rows, the gate scripts (`evaluation/gate/`), and the training recipes. Paths inside files are sanitized.
 - **License**: Apache-2.0 (code); suite labels CC BY-SA 4.0. See [LICENSE](LICENSE).
@@ -32,9 +32,16 @@ per-window raw predictions (`predictions*.jsonl`), per-task analyses, and the ru
 
 ## Source corpora
 
-The four third-party training corpora (security-gym-v4, AIT-LDS, linux-apt-2024, soc-alert-attack) are public datasets; links and per-corpus notes are maintained here rather than redistributing them.
+The four third-party training corpora are public datasets and are linked here rather than redistributed (the paper's §5.1 cites them):
 
-## Citation (forthcoming)
+| corpus (paper name) | source | reference |
+|---|---|---|
+| security-gym-v4 | Hugging Face `j-klawson/security-gym-v4`; full release on Zenodo | Lawson, K. (2026). Security-Gym Dataset v4.1. Zenodo. doi:10.5281/zenodo.21763493 |
+| AIT-LDS | Zenodo, AIT Log Data Set V2.1 | Landauer, M., Skopik, F., Frank, M., Hotwagner, W., Wurzenberger, M., Rauber, A. (2026). doi:10.5281/zenodo.19483937; testbed paper: Landauer et al., IEEE Trans. Reliability 70(1):402–415, 2021 |
+| linux-apt-2024 | Mendeley Data / Zenodo | Karim, S. S., Afzal, M., Iqbal, W., Abri, D. A. (2024). Data in Brief 54:110290; doi:10.5281/zenodo.10685642 |
+| soc-alert-attack | Hugging Face `alirezaaminzadeh/soc-alert-attack-dataset` (Apache-2.0, no accompanying paper) | https://huggingface.co/datasets/alirezaaminzadeh/soc-alert-attack-dataset |
+
+Per-corpus preparation (windowing, typed-question conversion, deduplication, SHA-256 manifests) is `evaluation/pack_suite.py`; the frozen manifests are under `suites/`.
 
 ## Citation
 
