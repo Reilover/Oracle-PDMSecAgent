@@ -1,0 +1,313 @@
+{
+ "source": {
+  "light": "<repo>/EVAL/LAYA-FAMILY/zeroshot_ours_v3.jsonl",
+  "heavy": {
+   "kev08": "<repo>/T2-KEV08/v3-bench-test/rows-TmethodA.json",
+   "kev4b": "<repo>/T1-KEV4B/round3-v3/bench-test/rows-TmethodA.json"
+  }
+ },
+ "tau_h": 0.7,
+ "shipped_tau": 0.9,
+ "semantics": "window-level escalation (online.py needs_tier2; heavy replaces all four answers); rules not replayed",
+ "estimator": "15 equal-frequency bins, micro, on accepted questions",
+ "variants": {
+  "kev08": {
+   "heavy": "<repo>/T2-KEV08/v3-bench-test/rows-TmethodA.json",
+   "escalated_window_share": 0.7677,
+   "rows": [
+    {
+     "tau": 0.75,
+     "tau_h": 0.7,
+     "n_acc": 1136,
+     "n_total": 1756,
+     "auto_share": 0.6469,
+     "disp": {
+      "auto": "0.647",
+      "err": "0.240",
+      "conf": "0.863",
+      "ece": "0.121",
+      "cert": "0.371",
+      "naive": "0.250"
+     },
+     "err": 0.2403,
+     "mean_conf": 0.8631,
+     "e_1_minus_conf": 0.1369,
+     "ece_acc": 0.1214,
+     "certified": 0.3714,
+     "naive": 0.25,
+     "escalated_window_share": 0.7677,
+     "prop_ii_holds": true,
+     "corollary_holds": true,
+     "shipped": false
+    },
+    {
+     "tau": 0.8,
+     "tau_h": 0.7,
+     "n_acc": 925,
+     "n_total": 1756,
+     "auto_share": 0.5268,
+     "disp": {
+      "auto": "0.527",
+      "err": "0.248",
+      "conf": "0.884",
+      "ece": "0.141",
+      "cert": "0.341",
+      "naive": "0.200"
+     },
+     "err": 0.2476,
+     "mean_conf": 0.8837,
+     "e_1_minus_conf": 0.1163,
+     "ece_acc": 0.141,
+     "certified": 0.341,
+     "naive": 0.2,
+     "escalated_window_share": 0.7677,
+     "prop_ii_holds": true,
+     "corollary_holds": true,
+     "shipped": false
+    },
+    {
+     "tau": 0.85,
+     "tau_h": 0.7,
+     "n_acc": 604,
+     "n_total": 1756,
+     "auto_share": 0.344,
+     "disp": {
+      "auto": "0.344",
+      "err": "0.278",
+      "conf": "0.912",
+      "ece": "0.195",
+      "cert": "0.345",
+      "naive": "0.150"
+     },
+     "err": 0.2781,
+     "mean_conf": 0.9122,
+     "e_1_minus_conf": 0.0878,
+     "ece_acc": 0.1949,
+     "certified": 0.3449,
+     "naive": 0.15,
+     "escalated_window_share": 0.7677,
+     "prop_ii_holds": true,
+     "corollary_holds": true,
+     "shipped": false
+    },
+    {
+     "tau": 0.9,
+     "tau_h": 0.7,
+     "n_acc": 345,
+     "n_total": 1756,
+     "auto_share": 0.1965,
+     "disp": {
+      "auto": "0.196",
+      "err": "0.319",
+      "conf": "0.944",
+      "ece": "0.263",
+      "cert": "0.363",
+      "naive": "0.100"
+     },
+     "err": 0.3188,
+     "mean_conf": 0.9441,
+     "e_1_minus_conf": 0.0559,
+     "ece_acc": 0.2629,
+     "certified": 0.3629,
+     "naive": 0.1,
+     "escalated_window_share": 0.7677,
+     "prop_ii_holds": true,
+     "corollary_holds": true,
+     "shipped": true,
+     "by_type": {
+      "tactic": {
+       "n": 168,
+       "err": 0.3452
+      },
+      "urgent": {
+       "n": 8,
+       "err": 0.75
+      },
+      "severity": {
+       "n": 151,
+       "err": 0.2252
+      },
+      "action": {
+       "n": 18,
+       "err": 0.6667
+      }
+     }
+    },
+    {
+     "tau": 0.95,
+     "tau_h": 0.7,
+     "n_acc": 131,
+     "n_total": 1756,
+     "auto_share": 0.0746,
+     "disp": {
+      "auto": "0.075",
+      "err": "0.435",
+      "conf": "0.970",
+      "ece": "0.409",
+      "cert": "0.459",
+      "naive": "0.050"
+     },
+     "err": 0.4351,
+     "mean_conf": 0.9702,
+     "e_1_minus_conf": 0.0298,
+     "ece_acc": 0.4095,
+     "certified": 0.4595,
+     "naive": 0.05,
+     "escalated_window_share": 0.7677,
+     "prop_ii_holds": true,
+     "corollary_holds": true,
+     "shipped": false
+    }
+   ]
+  },
+  "kev4b": {
+   "heavy": "<repo>/T1-KEV4B/round3-v3/bench-test/rows-TmethodA.json",
+   "escalated_window_share": 0.7677,
+   "rows": [
+    {
+     "tau": 0.75,
+     "tau_h": 0.7,
+     "n_acc": 1104,
+     "n_total": 1756,
+     "auto_share": 0.6287,
+     "disp": {
+      "auto": "0.629",
+      "err": "0.228",
+      "conf": "0.881",
+      "ece": "0.149",
+      "cert": "0.399",
+      "naive": "0.250"
+     },
+     "err": 0.2283,
+     "mean_conf": 0.8813,
+     "e_1_minus_conf": 0.1187,
+     "ece_acc": 0.1488,
+     "certified": 0.3988,
+     "naive": 0.25,
+     "escalated_window_share": 0.7677,
+     "prop_ii_holds": true,
+     "corollary_holds": true,
+     "shipped": false
+    },
+    {
+     "tau": 0.8,
+     "tau_h": 0.7,
+     "n_acc": 958,
+     "n_total": 1756,
+     "auto_share": 0.5456,
+     "disp": {
+      "auto": "0.546",
+      "err": "0.238",
+      "conf": "0.898",
+      "ece": "0.162",
+      "cert": "0.362",
+      "naive": "0.200"
+     },
+     "err": 0.238,
+     "mean_conf": 0.8976,
+     "e_1_minus_conf": 0.1024,
+     "ece_acc": 0.1622,
+     "certified": 0.3622,
+     "naive": 0.2,
+     "escalated_window_share": 0.7677,
+     "prop_ii_holds": true,
+     "corollary_holds": true,
+     "shipped": false
+    },
+    {
+     "tau": 0.85,
+     "tau_h": 0.7,
+     "n_acc": 704,
+     "n_total": 1756,
+     "auto_share": 0.4009,
+     "disp": {
+      "auto": "0.401",
+      "err": "0.277",
+      "conf": "0.922",
+      "ece": "0.207",
+      "cert": "0.357",
+      "naive": "0.150"
+     },
+     "err": 0.277,
+     "mean_conf": 0.922,
+     "e_1_minus_conf": 0.078,
+     "ece_acc": 0.2067,
+     "certified": 0.3567,
+     "naive": 0.15,
+     "escalated_window_share": 0.7677,
+     "prop_ii_holds": true,
+     "corollary_holds": true,
+     "shipped": false
+    },
+    {
+     "tau": 0.9,
+     "tau_h": 0.7,
+     "n_acc": 466,
+     "n_total": 1756,
+     "auto_share": 0.2654,
+     "disp": {
+      "auto": "0.265",
+      "err": "0.320",
+      "conf": "0.949",
+      "ece": "0.272",
+      "cert": "0.372",
+      "naive": "0.100"
+     },
+     "err": 0.3197,
+     "mean_conf": 0.9494,
+     "e_1_minus_conf": 0.0506,
+     "ece_acc": 0.2716,
+     "certified": 0.3716,
+     "naive": 0.1,
+     "escalated_window_share": 0.7677,
+     "prop_ii_holds": true,
+     "corollary_holds": true,
+     "shipped": true,
+     "by_type": {
+      "tactic": {
+       "n": 85,
+       "err": 0.3529
+      },
+      "urgent": {
+       "n": 117,
+       "err": 0.0171
+      },
+      "severity": {
+       "n": 196,
+       "err": 0.352
+      },
+      "action": {
+       "n": 68,
+       "err": 0.7059
+      }
+     }
+    },
+    {
+     "tau": 0.95,
+     "tau_h": 0.7,
+     "n_acc": 222,
+     "n_total": 1756,
+     "auto_share": 0.1264,
+     "disp": {
+      "auto": "0.126",
+      "err": "0.446",
+      "conf": "0.973",
+      "ece": "0.419",
+      "cert": "0.469",
+      "naive": "0.050"
+     },
+     "err": 0.4459,
+     "mean_conf": 0.9732,
+     "e_1_minus_conf": 0.0268,
+     "ece_acc": 0.4191,
+     "certified": 0.4691,
+     "naive": 0.05,
+     "escalated_window_share": 0.7677,
+     "prop_ii_holds": true,
+     "corollary_holds": true,
+     "shipped": false
+    }
+   ]
+  }
+ }
+}

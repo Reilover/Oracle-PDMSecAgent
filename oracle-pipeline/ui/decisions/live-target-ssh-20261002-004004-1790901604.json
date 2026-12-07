@@ -1,0 +1,9 @@
+{
+ "ts": "2026-10-02T08:40:51.585",
+ "event": "human_decision",
+ "window_id": "live-target-ssh-20261002-004004-1790901604",
+ "decision": "confirm",
+ "question_decisions": {},
+ "note": "M-E1验收:hydra爆破窗人工确认",
+ "actor": "analyst@ui"
+}

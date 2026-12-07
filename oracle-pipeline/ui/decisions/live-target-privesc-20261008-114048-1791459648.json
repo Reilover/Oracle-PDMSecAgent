@@ -1,0 +1,9 @@
+{
+ "ts": "2026-10-08T19:43:05.039",
+ "event": "human_decision",
+ "window_id": "live-target-privesc-20261008-114048-1791459648",
+ "decision": "confirm",
+ "question_decisions": {},
+ "note": "",
+ "actor": "analyst@ui"
+}

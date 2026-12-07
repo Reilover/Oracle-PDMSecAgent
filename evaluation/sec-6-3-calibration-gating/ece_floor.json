@@ -1,0 +1,12 @@
+{
+ "estimator": "15 equal-frequency bins (n//15 chunks), micro over 1756 test questions, deployed temperature",
+ "ece_test_pooled": {
+  "Kev-4B (T=2.0467)": 0.184,
+  "Kev-0.8B (T=1.9097)": 0.116,
+  "laya (RLCD native)": 0.09
+ },
+ "mean": 0.13,
+ "maximum": 0.184,
+ "acceptance_line": 0.2,
+ "all_pass": true
+}

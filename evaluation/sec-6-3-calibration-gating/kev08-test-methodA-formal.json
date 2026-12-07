@@ -1,0 +1,37 @@
+{
+  "line": "kev08",
+  "fit": "method A: one temperature fitted on oracle-v3 calibration split (55 windows / 220 questions), min micro NLL over 121-point log grid 0.25..4",
+  "head_pt_temperature": 1.909683207820833,
+  "calib_refit_temperature": 1.909683207820833,
+  "head_matches_calib_refit": true,
+  "test_n_rows": 1756,
+  "test_n_clean_knowable": 1756,
+  "arms": {
+    "raw_T1": {
+      "n": 1756,
+      "acc": 0.7369020501138952,
+      "ece": 0.1642522341267062,
+      "brier": 0.4596280811513753,
+      "nll": 1.3615990291117288,
+      "mean_conf": 0.897507363146251,
+      "confident_error_rate": 0.16173120728929385,
+      "coverage_at_5pct_error": 0.0011389521640091116,
+      "coverage_at_1pct_error": 0.0011389521640091116,
+      "aurc": 0.27569535862908684,
+      "error_rate_at_0_9": 0.2450388265746333
+    },
+    "methodA_calibrated": {
+      "n": 1756,
+      "acc": 0.7369020501138952,
+      "ece": 0.11433218496378286,
+      "brier": 0.44523298396492483,
+      "nll": 0.9513274963133482,
+      "mean_conf": 0.7572941755775124,
+      "confident_error_rate": 0.058656036446469245,
+      "coverage_at_5pct_error": 0.0028473804100227792,
+      "coverage_at_1pct_error": 0.0028473804100227792,
+      "aurc": 0.28704412697821236,
+      "error_rate_at_0_9": 0.34219269102990035
+    }
+  }
+}

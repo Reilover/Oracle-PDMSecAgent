@@ -1,0 +1,560 @@
+[kev] serve 在线 → Tier2 可用: http://127.0.0.1:8023
+<pipeline>/tier1_laya.py:42: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using temperature[1]=9.042235374450684 -> 5, temperature[2]=9.223044395446777 -> 5. Treat confidence from the affected entries as uncalibrated.
+  self.agent = Agent(CKPT, device=device)
+[laya] loaded in 5.5s (CPU)
+[online] tail <repo>/runtime/events poll=2.0s 已消费 118 窗（幂等）
+[warn] tokenizer 不可用(We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.
+Check your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.),退回字符估算
+[1] live-target-privesc-20261002-010946-1790903386 path=tier1_laya→tier2_kev→tier3_ui
+[2] live-target-privesc-20261002-090203-1790931723 path=tier0_rule
+[3] live-target-privesc-20261008-113548-1791459348 path=tier1_laya→tier3_ui
+[4] live-target-privesc-20261008-113608-1791459368 path=tier1_laya→tier3_ui
+[5] live-target-privesc-20261008-113648-1791459408 path=tier0_rule
+[6] live-target-privesc-20261008-113658-1791459418 path=tier0_rule
+[7] live-target-privesc-20261008-113708-1791459428 path=tier0_rule
+[8] live-target-privesc-20261008-113718-1791459438 path=tier0_rule
+[9] live-target-privesc-20261008-113728-1791459448 path=tier0_rule
+[10] live-target-privesc-20261008-113738-1791459458 path=tier0_rule
+[11] live-target-privesc-20261008-113748-1791459468 path=tier0_rule
+[12] live-target-privesc-20261008-113758-1791459478 path=tier0_rule
+[13] live-target-privesc-20261008-113808-1791459488 path=tier0_rule
+[14] live-target-privesc-20261008-113958-1791459598 path=tier0_rule
+[15] live-target-privesc-20261008-114008-1791459608 path=tier0_rule
+[16] live-target-privesc-20261008-114048-1791459648 path=tier1_laya→tier3_ui
+[17] live-target-privesc-20261008-114158-1791459718 path=tier1_laya→tier2_kev→tier3_ui
+[18] live-target-db-20261009-001945-1791505185 path=tier1_laya→tier2_kev→tier3_ui
+[19] live-target-ftp-20261009-001945-1791505185 path=tier1_laya→tier2_kev→tier3_ui
+[20] live-target-ssh-20261009-001945-1791505185 path=tier1_laya→tier2_kev→tier3_ui
+[21] live-target-web-20261009-001945-1791505185 path=tier1_laya→tier2_kev→tier3_ui
+[kev] serve 在线 → Tier2 可用: http://127.0.0.1:8023
+<pipeline>/tier1_laya.py:42: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using temperature[1]=9.042235374450684 -> 5, temperature[2]=9.223044395446777 -> 5. Treat confidence from the affected entries as uncalibrated.
+  self.agent = Agent(CKPT, device=device)
+[laya] loaded in 5.2s (CPU)
+[online] tail <repo>/runtime/events poll=2.0s 已消费 139 窗（幂等）
+[warn] tokenizer 不可用(We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.
+Check your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.),退回字符估算
+[1] live-target-privesc-20261009-002405-1791505445 path=tier1_laya→tier2_kev→tier3_ui
+[2] live-target-privesc-20261009-002415-1791505455 path=tier1_laya→tier3_ui
+[3] live-target-privesc-20261009-002625-1791505585 path=tier1_laya→tier2_kev→tier3_ui
+[4] live-target-privesc-20261009-002635-1791505595 path=tier0_rule
+[5] live-target-privesc-20261009-002645-1791505605 path=tier0_rule
+[6] live-target-privesc-20261009-002655-1791505615 path=tier1_laya→tier2_kev→tier3_ui
+[7] live-target-ssh-20261009-002801-1791505681 path=tier1_laya→tier2_kev→tier3_ui
+[8] live-target-privesc-20261009-002804-1791505684 path=tier0_rule
+[9] live-target-privesc-20261009-002818-1791505698 path=tier0_rule
+[10] live-target-privesc-20261009-002831-1791505711 path=tier1_laya→tier2_kev→tier3_ui
+[11] live-target-ftp-20261009-002948-1791505788 path=tier1_laya→tier2_kev→tier3_ui
+[12] live-target-ssh-20261009-002948-1791505788 path=tier1_laya→tier2_kev→tier3_ui
+[13] live-target-db-20261009-010213-1791507733 path=tier1_laya→tier2_kev→tier3_ui
+[14] live-target-ftp-20261009-010213-1791507733 path=tier1_laya→tier2_kev→tier3_ui
+[15] live-target-privesc-20261009-010213-1791507733 path=tier1_laya→tier3_ui
+[16] live-target-ssh-20261009-010213-1791507733 path=tier1_laya→tier2_kev→tier3_ui
+[17] live-target-web-20261009-010213-1791507733 path=tier1_laya→tier2_kev→tier3_ui
+[18] live-target-privesc-20261009-010223-1791507743 path=tier1_laya→tier2_kev→tier3_ui
+[19] live-target-privesc-20261009-010253-1791507773 path=tier1_laya→tier3_ui
+[20] live-target-web-20261009-010253-1791507773 path=tier1_laya→tier2_kev→tier3_ui
+[21] live-target-web-20261009-010333-1791507813 path=tier1_laya→tier3_ui
+[22] live-target-ftp-20261009-010603-1791507963 path=tier1_laya→tier2_kev→tier3_ui
+[23] live-target-ssh-20261009-010603-1791507963 path=tier1_laya→tier2_kev→tier3_ui
+[24] live-target-ftp-20261009-010633-1791507993 path=tier1_laya→tier2_kev→tier3_ui
+[25] live-target-ssh-20261009-010633-1791507993 path=tier1_laya→tier2_kev→tier3_ui
+[26] live-target-db-20261009-010723-1791508043 path=tier1_laya→tier2_kev→tier3_ui
+[27] live-target-web-20261009-010723-1791508043 path=tier1_laya→tier2_kev→tier3_ui
+[28] live-target-db-20261009-010753-1791508073 path=tier1_laya→tier2_kev→tier3_ui
+[29] live-target-ftp-20261009-010753-1791508073 path=tier1_laya→tier2_kev→tier3_ui
+[30] live-target-ssh-20261009-010753-1791508073 path=tier1_laya→tier2_kev→tier3_ui
+[31] live-target-web-20261009-010753-1791508073 path=tier1_laya→tier2_kev→tier3_ui
+[32] live-target-web-20261009-010803-1791508083 path=tier1_laya→tier2_kev→tier3_ui
+[33] live-target-ssh-20261009-010833-1791508113 path=tier1_laya→tier3_ui
+[34] live-target-ssh-20261009-011649-1791508609 path=tier1_laya→tier2_kev→tier3_ui
+[35] live-target-ssh-20261009-011702-1791508622 path=tier1_laya→tier2_kev→tier3_ui
+[36] live-target-ssh-20261009-012604-1791509164 path=tier1_laya→tier2_kev→tier3_ui
+[37] live-target-ssh-20261009-012617-1791509177 path=tier1_laya→tier2_kev→tier3_ui
+[38] live-target-ssh-20261009-012641-1791509201 path=tier1_laya→tier2_kev→tier3_ui
+[39] live-target-ssh-20261009-012718-1791509238 path=tier1_laya→tier2_kev→tier3_ui
+[40] live-target-web-20261009-012733-1791509253 path=tier1_laya→tier2_kev→tier3_ui
+[41] live-target-ssh-20261009-014841-1791510521 path=tier1_laya→tier2_kev→tier3_ui
+[42] live-target-web-20261009-014841-1791510521 path=tier1_laya→tier2_kev→tier3_ui
+[43] live-target-ssh-20261009-014911-1791510551 path=tier1_laya→tier2_kev→tier3_ui
+[44] live-target-ssh-20261009-014951-1791510591 path=tier1_laya→tier2_kev→tier3_ui
+[45] live-target-privesc-20261009-015321-1791510801 path=tier1_laya→tier2_kev→tier3_ui
+[kev] serve 不可达（kev /v1/models 不可达） → 降级模式：Tier1 结果 + tier2_unavailable 标记（不自动拉起，E-D2）
+Traceback (most recent call last):
+  File "<home>/.hermes/installs/02367b18ffa62a71/environments/424cd320003545489e398085df5a18f3/venv/lib/python3.14/site-packages/numpy/_core/__init__.py", line 24, in <module>
+    from . import multiarray
+  File "<home>/.hermes/installs/02367b18ffa62a71/environments/424cd320003545489e398085df5a18f3/venv/lib/python3.14/site-packages/numpy/_core/multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "<home>/.hermes/installs/02367b18ffa62a71/environments/424cd320003545489e398085df5a18f3/venv/lib/python3.14/site-packages/numpy/_core/overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<pipeline>/online.py", line 268, in <module>
+    main()
+  File "<pipeline>/online.py", line 224, in main
+    laya = LayaTier(device="cpu")
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "<pipeline>/tier1_laya.py", line 41, in __init__
+    from laya.agent import Agent
+  File "<home>/laya/laya/__init__.py", line 3, in <module>
+    from .agent import Agent, RLAgent, load
+  File "<home>/laya/laya/agent.py", line 7, in <module>
+    import numpy as np
+  File "<home>/.hermes/installs/02367b18ffa62a71/environments/424cd320003545489e398085df5a18f3/venv/lib/python3.14/site-packages/numpy/__init__.py", line 112, in <module>
+    from numpy.__config__ import show_config
+  File "<home>/.hermes/installs/02367b18ffa62a71/environments/424cd320003545489e398085df5a18f3/venv/lib/python3.14/site-packages/numpy/__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "<home>/.hermes/installs/02367b18ffa62a71/environments/424cd320003545489e398085df5a18f3/venv/lib/python3.14/site-packages/numpy/_core/__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-311' or the platform 'linux':
+
+  * _multiarray_umath.cpython-314-x86_64-linux-gnu.so
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.11 from "<home>/spark2_5/bin/python"
+  * The NumPy version is: "2.4.3"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+
+[kev] serve 不可达（kev /v1/models 不可达） → 降级模式：Tier1 结果 + tier2_unavailable 标记（不自动拉起，E-D2）
+<pipeline>/tier1_laya.py:42: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using temperature[1]=9.042235374450684 -> 5, temperature[2]=9.223044395446777 -> 5. Treat confidence from the affected entries as uncalibrated.
+  self.agent = Agent(CKPT, device=device)
+[laya] loaded in 7.7s (CPU)
+[online] tail <repo>/runtime/events poll=2.0s 已消费 184 窗（幂等）
+[warn] tokenizer 不可用(We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.
+Check your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.),退回字符估算
+[1] live-target-privesc-20261010-112123-1791631283 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[2] live-target-privesc-20261010-112136-1791631296 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[3] live-target-privesc-20261010-112148-1791631308 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[4] live-target-privesc-20261010-112549-1791631549 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[5] live-target-privesc-20261010-112602-1791631562 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[6] live-target-privesc-20261010-112614-1791631574 path=tier0_rule
+[7] live-target-privesc-20261010-112627-1791631587 path=tier0_rule
+[8] live-target-privesc-20261010-165035-1791651035 path=tier1_laya→tier2_kev→tier3_ui
+[9] live-target-privesc-20261010-165047-1791651047 path=tier0_rule
+[10] live-target-privesc-20261010-165100-1791651060 path=tier0_rule
+[11] live-target-ssh-20261010-165110-1791651070 path=tier1_laya→tier2_kev→tier3_ui
+[12] live-target-privesc-20261010-165113-1791651073 path=tier1_laya→tier2_kev→tier3_ui
+[13] live-target-privesc-20261010-165203-1791651123 path=tier0_rule
+[14] live-target-privesc-20261010-165215-1791651135 path=tier0_rule
+[15] live-target-privesc-20261010-165227-1791651147 path=tier1_laya→tier3_ui
+[16] live-target-privesc-20261010-165317-1791651197 path=tier1_laya→tier2_kev→tier3_ui
+[17] live-target-privesc-20261010-165329-1791651209 path=tier0_rule
+[18] live-target-privesc-20261010-165341-1791651221 path=tier0_rule
+[19] live-target-privesc-20261010-165354-1791651234 path=tier1_laya→tier2_kev→tier3_ui
+[20] live-target-privesc-20261010-171958-1791652798 path=tier0_rule
+[21] live-target-privesc-20261010-172011-1791652811 path=tier0_rule
+[22] live-target-privesc-20261010-172023-1791652823 path=tier0_rule
+[23] live-target-ssh-20261010-172033-1791652833 path=tier1_laya→tier2_kev→tier3_ui
+[24] live-target-privesc-20261010-172113-1791652873 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[25] live-target-privesc-20261010-172125-1791652885 path=tier0_rule
+[26] live-target-privesc-20261010-172138-1791652898 path=tier0_rule
+[27] live-target-privesc-20261010-172150-1791652910 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[28] live-target-privesc-20261010-172239-1791652959 path=tier0_rule
+[29] live-target-privesc-20261010-172252-1791652972 path=tier0_rule
+[30] live-target-privesc-20261010-172304-1791652984 path=tier0_rule
+[31] live-target-privesc-20261010-172316-1791652996 path=tier1_laya→tier2_kev→tier3_ui
+[32] live-target-web-20261010-172430-1791653070 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[33] live-target-privesc-20261010-175000-1791654600 path=tier0_rule
+[34] live-target-privesc-20261010-175012-1791654612 path=tier0_rule
+[35] live-target-privesc-20261010-175025-1791654625 path=tier0_rule
+[36] live-target-ssh-20261010-175035-1791654635 path=tier1_laya→tier2_kev→tier3_ui
+[37] live-target-privesc-20261010-175114-1791654674 path=tier0_rule
+[38] live-target-privesc-20261010-175127-1791654687 path=tier0_rule
+[39] live-target-privesc-20261010-175139-1791654699 path=tier0_rule
+[40] live-target-privesc-20261010-175241-1791654761 path=tier0_rule
+[41] live-target-privesc-20261010-175253-1791654773 path=tier0_rule
+[42] live-target-privesc-20261010-175305-1791654785 path=tier0_rule
+[43] live-target-privesc-20261010-181708-1791656228 path=tier0_rule
+[44] live-target-privesc-20261010-181720-1791656240 path=tier0_rule
+[45] live-target-privesc-20261010-181732-1791656252 path=tier0_rule
+[46] live-target-ssh-20261010-181742-1791656262 path=tier1_laya→tier2_kev→tier3_ui
+[47] live-target-privesc-20261010-181822-1791656302 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[48] live-target-privesc-20261010-181834-1791656314 path=tier0_rule
+[49] live-target-privesc-20261010-181847-1791656327 path=tier0_rule
+[50] live-target-privesc-20261010-181859-1791656339 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[51] live-target-privesc-20261010-181948-1791656388 path=tier1_laya→tier2_kev→tier3_ui
+[52] live-target-privesc-20261010-182001-1791656401 path=tier0_rule
+[53] live-target-privesc-20261010-182013-1791656413 path=tier0_rule
+[54] live-target-privesc-20261010-182025-1791656425 path=tier1_laya→tier3_ui
+[55] live-target-privesc-20261010-184550-1791657950 path=tier0_rule
+[56] live-target-privesc-20261010-184603-1791657963 path=tier0_rule
+[57] live-target-ssh-20261010-184613-1791657973 path=tier1_laya→tier2_kev→tier3_ui
+[58] live-target-privesc-20261010-184616-1791657976 path=tier1_laya→tier2_kev→tier3_ui
+[59] live-target-privesc-20261010-184705-1791658025 path=tier0_rule
+[60] live-target-privesc-20261010-184717-1791658037 path=tier0_rule
+[61] live-target-privesc-20261010-184730-1791658050 path=tier0_rule
+[62] live-target-privesc-20261010-184831-1791658111 path=tier0_rule
+[63] live-target-privesc-20261010-184843-1791658123 path=tier0_rule
+[64] live-target-privesc-20261010-184856-1791658136 path=tier1_laya→tier3_ui
+[65] live-target-privesc-20261010-191529-1791659729 path=tier0_rule
+[66] live-target-privesc-20261010-191541-1791659741 path=tier0_rule
+[67] live-target-ssh-20261010-191551-1791659751 path=tier1_laya→tier2_kev→tier3_ui
+[68] live-target-privesc-20261010-191554-1791659754 path=tier1_laya→tier2_kev→tier3_ui
+[69] live-target-privesc-20261010-191643-1791659803 path=tier0_rule
+[70] live-target-privesc-20261010-191655-1791659815 path=tier0_rule
+[71] live-target-privesc-20261010-191708-1791659828 path=tier0_rule
+[72] live-target-privesc-20261010-191720-1791659840 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[73] live-target-privesc-20261010-191810-1791659890 path=tier0_rule
+[74] live-target-privesc-20261010-191822-1791659902 path=tier0_rule
+[75] live-target-privesc-20261010-191834-1791659914 path=tier0_rule
+[76] live-target-privesc-20261010-194246-1791661366 path=tier0_rule
+[77] live-target-privesc-20261010-194258-1791661378 path=tier0_rule
+[78] live-target-privesc-20261010-194310-1791661390 path=tier0_rule
+[79] live-target-ssh-20261010-194320-1791661400 path=tier1_laya→tier2_kev→tier3_ui
+[80] live-target-privesc-20261010-194400-1791661440 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[81] live-target-privesc-20261010-194412-1791661452 path=tier0_rule
+[82] live-target-privesc-20261010-194425-1791661465 path=tier0_rule
+[83] live-target-privesc-20261010-194437-1791661477 path=tier1_laya→tier3_ui
+[84] live-target-privesc-20261010-194527-1791661527 path=tier0_rule
+[85] live-target-privesc-20261010-194539-1791661539 path=tier0_rule
+[86] live-target-privesc-20261010-194551-1791661551 path=tier0_rule
+[87] live-target-privesc-20261010-201102-1791663062 path=tier0_rule
+[88] live-target-privesc-20261010-201114-1791663074 path=tier0_rule
+[89] live-target-ssh-20261010-201124-1791663084 path=tier1_laya→tier2_kev→tier3_ui
+[90] live-target-privesc-20261010-201127-1791663087 path=tier1_laya→tier3_ui
+[91] live-target-privesc-20261010-201216-1791663136 path=tier0_rule
+[92] live-target-privesc-20261010-201229-1791663149 path=tier0_rule
+[93] live-target-privesc-20261010-201241-1791663161 path=tier0_rule
+[94] live-target-privesc-20261010-201343-1791663223 path=tier0_rule
+[95] live-target-privesc-20261010-201355-1791663235 path=tier0_rule
+[96] live-target-privesc-20261010-201408-1791663248 path=tier0_rule
+[97] live-target-privesc-20261010-203858-1791664738 path=tier0_rule
+[98] live-target-privesc-20261010-203911-1791664751 path=tier0_rule
+[99] live-target-privesc-20261010-203924-1791664764 path=tier0_rule
+[100] live-target-ssh-20261010-203934-1791664774 path=tier1_laya→tier2_kev→tier3_ui
+[101] live-target-privesc-20261010-203937-1791664777 path=tier1_laya→tier2_kev→tier3_ui
+[102] live-target-privesc-20261010-204026-1791664826 path=tier0_rule
+[103] live-target-privesc-20261010-204038-1791664838 path=tier0_rule
+[104] live-target-privesc-20261010-204050-1791664850 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[105] live-target-privesc-20261010-204140-1791664900 path=tier1_laya→tier2_kev→tier3_ui
+[106] live-target-privesc-20261010-204152-1791664912 path=tier0_rule
+[107] live-target-privesc-20261010-204204-1791664924 path=tier0_rule
+[108] live-target-privesc-20261010-204217-1791664937 path=tier1_laya→tier2_kev→tier3_ui
+[109] live-target-privesc-20261010-210732-1791666452 path=tier0_rule
+[110] live-target-privesc-20261010-210745-1791666465 path=tier0_rule
+[111] live-target-privesc-20261010-210757-1791666477 path=tier1_laya→tier3_ui
+[112] live-target-ssh-20261010-210807-1791666487 path=tier1_laya→tier2_kev→tier3_ui
+[113] live-target-privesc-20261010-210847-1791666527 path=tier0_rule
+[114] live-target-privesc-20261010-210859-1791666539 path=tier0_rule
+[115] live-target-privesc-20261010-210911-1791666551 path=tier0_rule
+[116] live-target-privesc-20261010-210923-1791666563 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[117] live-target-privesc-20261010-211013-1791666613 path=tier0_rule
+[118] live-target-privesc-20261010-211025-1791666625 path=tier0_rule
+[119] live-target-privesc-20261010-211037-1791666637 path=tier0_rule
+[120] live-target-privesc-20261010-211050-1791666650 path=tier1_laya→tier2_kev→tier3_ui
+[121] live-target-privesc-20261010-213553-1791668153 path=tier0_rule
+[122] live-target-privesc-20261010-213605-1791668165 path=tier0_rule
+[123] live-target-privesc-20261010-213618-1791668178 path=tier1_laya→tier3_ui
+[124] live-target-ssh-20261010-213628-1791668188 path=tier1_laya→tier2_kev→tier3_ui
+[125] live-target-privesc-20261010-213707-1791668227 path=tier0_rule
+[126] live-target-privesc-20261010-213720-1791668240 path=tier0_rule
+[127] live-target-privesc-20261010-213732-1791668252 path=tier0_rule
+[128] live-target-privesc-20261010-213744-1791668264 path=tier1_laya→tier3_ui
+[129] live-target-privesc-20261010-213833-1791668313 path=tier0_rule
+[130] live-target-privesc-20261010-213846-1791668326 path=tier0_rule
+[131] live-target-privesc-20261010-213858-1791668338 path=tier0_rule
+[132] live-target-privesc-20261010-213910-1791668350 path=tier1_laya→tier2_kev→tier3_ui
+[133] live-target-privesc-20261010-220257-1791669777 path=tier0_rule
+[134] live-target-privesc-20261010-220310-1791669790 path=tier0_rule
+[135] live-target-privesc-20261010-220323-1791669803 path=tier0_rule
+[136] live-target-ssh-20261010-220333-1791669813 path=tier1_laya→tier2_kev→tier3_ui
+[137] live-target-privesc-20261010-220335-1791669815 path=tier1_laya→tier2_kev→tier3_ui
+[138] live-target-privesc-20261010-220424-1791669864 path=tier0_rule
+[139] live-target-privesc-20261010-220437-1791669877 path=tier0_rule
+[140] live-target-privesc-20261010-220449-1791669889 path=tier1_laya→tier3_ui
+[141] live-target-privesc-20261010-220538-1791669938 path=tier1_laya→tier2_kev→tier3_ui
+[142] live-target-privesc-20261010-220550-1791669950 path=tier0_rule
+[143] live-target-privesc-20261010-220603-1791669963 path=tier0_rule
+[144] live-target-privesc-20261010-220615-1791669975 path=tier1_laya→tier2_kev→tier3_ui
+[145] live-target-privesc-20261010-222937-1791671377 path=tier0_rule
+[146] live-target-privesc-20261010-222950-1791671390 path=tier0_rule
+[147] live-target-privesc-20261010-223002-1791671402 path=tier0_rule
+[148] live-target-ssh-20261010-223012-1791671412 path=tier1_laya→tier2_kev→tier3_ui
+[149] live-target-privesc-20261010-223015-1791671415 path=tier1_laya→tier2_kev→tier3_ui
+[150] live-target-privesc-20261010-223104-1791671464 path=tier0_rule
+[151] live-target-privesc-20261010-223116-1791671476 path=tier0_rule
+[152] live-target-privesc-20261010-223129-1791671489 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[153] live-target-privesc-20261010-223218-1791671538 path=tier1_laya→tier2_kev→tier3_ui
+[154] live-target-privesc-20261010-223230-1791671550 path=tier0_rule
+[155] live-target-privesc-20261010-223242-1791671562 path=tier0_rule
+[156] live-target-privesc-20261010-223255-1791671575 path=tier1_laya→tier3_ui
+[157] live-target-privesc-20261010-225844-1791673124 path=tier0_rule
+[158] live-target-privesc-20261010-225857-1791673137 path=tier0_rule
+[159] live-target-privesc-20261010-225910-1791673150 path=tier0_rule
+[160] live-target-ssh-20261010-225920-1791673160 path=tier0_rule
+[161] live-target-privesc-20261010-225959-1791673199 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[162] live-target-privesc-20261010-230011-1791673211 path=tier0_rule
+[163] live-target-privesc-20261010-230023-1791673223 path=tier0_rule
+[164] live-target-privesc-20261010-230036-1791673236 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[165] live-target-privesc-20261010-230125-1791673285 path=tier1_laya→tier2_kev→tier3_ui
+[166] live-target-privesc-20261010-230137-1791673297 path=tier0_rule
+[167] live-target-privesc-20261010-230150-1791673310 path=tier0_rule
+[168] live-target-privesc-20261010-230202-1791673322 path=tier1_laya→tier2_kev→tier3_ui
+[169] live-target-privesc-20261010-232547-1791674747 path=tier0_rule
+[170] live-target-privesc-20261010-232600-1791674760 path=tier0_rule
+[171] live-target-privesc-20261010-232612-1791674772 path=tier0_rule
+[172] live-target-ssh-20261010-232622-1791674782 path=tier1_laya→tier2_kev→tier3_ui
+[173] live-target-privesc-20261010-232702-1791674822 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[174] live-target-privesc-20261010-232715-1791674835 path=tier0_rule
+[175] live-target-privesc-20261010-232727-1791674847 path=tier0_rule
+[176] live-target-privesc-20261010-232739-1791674859 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[177] live-target-privesc-20261010-232828-1791674908 path=tier0_rule
+[178] live-target-privesc-20261010-232841-1791674921 path=tier0_rule
+[179] live-target-privesc-20261010-232853-1791674933 path=tier0_rule
+[180] live-target-privesc-20261010-235552-1791676552 path=tier1_laya→tier2_kev→tier3_ui
+[181] live-target-privesc-20261010-235604-1791676564 path=tier0_rule
+[182] live-target-privesc-20261010-235617-1791676577 path=tier0_rule
+[183] live-target-ssh-20261010-235627-1791676587 path=tier1_laya→tier2_kev→tier3_ui
+[184] live-target-privesc-20261010-235629-1791676589 path=tier1_laya→tier2_kev→tier3_ui
+[185] live-target-privesc-20261010-235719-1791676639 path=tier0_rule
+[186] live-target-privesc-20261010-235731-1791676651 path=tier0_rule
+[187] live-target-privesc-20261010-235744-1791676664 path=tier0_rule
+[188] live-target-privesc-20261010-235845-1791676725 path=tier0_rule
+[189] live-target-privesc-20261010-235858-1791676738 path=tier0_rule
+[190] live-target-privesc-20261010-235910-1791676750 path=tier0_rule
+[191] live-target-privesc-20261011-002334-1791678214 path=tier0_rule
+[192] live-target-privesc-20261011-002346-1791678226 path=tier0_rule
+[193] live-target-privesc-20261011-002359-1791678239 path=tier0_rule
+[194] live-target-ssh-20261011-002409-1791678249 path=tier1_laya→tier2_kev→tier3_ui
+[195] live-target-privesc-20261011-002448-1791678288 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[196] live-target-privesc-20261011-002500-1791678300 path=tier0_rule
+[197] live-target-privesc-20261011-002513-1791678313 path=tier0_rule
+[198] live-target-privesc-20261011-002525-1791678325 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[199] live-target-privesc-20261011-002614-1791678374 path=tier1_laya→tier2_kev→tier3_ui
+[200] live-target-privesc-20261011-002626-1791678386 path=tier0_rule
+[201] live-target-privesc-20261011-002639-1791678399 path=tier0_rule
+[202] live-target-privesc-20261011-002651-1791678411 path=tier1_laya→tier3_ui
+[203] live-target-privesc-20261011-005053-1791679853 path=tier0_rule
+[204] live-target-privesc-20261011-005106-1791679866 path=tier0_rule
+[205] live-target-privesc-20261011-005118-1791679878 path=tier0_rule
+[206] live-target-ssh-20261011-005128-1791679888 path=tier1_laya→tier2_kev→tier3_ui
+[207] live-target-privesc-20261011-005131-1791679891 path=tier1_laya→tier2_kev→tier3_ui
+[208] live-target-privesc-20261011-005220-1791679940 path=tier0_rule
+[209] live-target-privesc-20261011-005232-1791679952 path=tier0_rule
+[210] live-target-privesc-20261011-005245-1791679965 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[211] live-target-privesc-20261011-005334-1791680014 path=tier1_laya→tier2_kev→tier3_ui
+[212] live-target-privesc-20261011-005346-1791680026 path=tier0_rule
+[213] live-target-privesc-20261011-005359-1791680039 path=tier0_rule
+[214] live-target-privesc-20261011-005411-1791680051 path=tier1_laya→tier2_kev→tier3_ui
+[215] live-target-privesc-20261011-012057-1791681657 path=tier0_rule
+[216] live-target-privesc-20261011-012110-1791681670 path=tier0_rule
+[217] live-target-privesc-20261011-012123-1791681683 path=tier0_rule
+[218] live-target-ssh-20261011-012133-1791681693 path=tier1_laya→tier2_kev→tier3_ui
+[219] live-target-privesc-20261011-012212-1791681732 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[220] live-target-privesc-20261011-012225-1791681745 path=tier0_rule
+[221] live-target-privesc-20261011-012237-1791681757 path=tier0_rule
+[222] live-target-privesc-20261011-012249-1791681769 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[223] live-target-privesc-20261011-012339-1791681819 path=tier1_laya→tier2_kev→tier3_ui
+[224] live-target-privesc-20261011-012351-1791681831 path=tier0_rule
+[225] live-target-privesc-20261011-012403-1791681843 path=tier0_rule
+[226] live-target-privesc-20261011-012416-1791681856 path=tier1_laya→tier2_kev→tier3_ui
+[227] live-target-privesc-20261011-014947-1791683387 path=tier1_laya→tier2_kev→tier3_ui
+[228] live-target-privesc-20261011-014959-1791683399 path=tier0_rule
+[229] live-target-privesc-20261011-015012-1791683412 path=tier0_rule
+[230] live-target-ssh-20261011-015022-1791683422 path=tier1_laya→tier2_kev→tier3_ui
+[231] live-target-privesc-20261011-015024-1791683424 path=tier1_laya→tier3_ui
+[232] live-target-privesc-20261011-015114-1791683474 path=tier0_rule
+[233] live-target-privesc-20261011-015126-1791683486 path=tier0_rule
+[234] live-target-privesc-20261011-015138-1791683498 path=tier0_rule
+[235] live-target-privesc-20261011-015240-1791683560 path=tier0_rule
+[236] live-target-privesc-20261011-015252-1791683572 path=tier0_rule
+[237] live-target-privesc-20261011-015305-1791683585 path=tier0_rule
+[238] live-target-privesc-20261011-021834-1791685114 path=tier0_rule
+[239] live-target-privesc-20261011-021846-1791685126 path=tier0_rule
+[240] live-target-ssh-20261011-021856-1791685136 path=tier1_laya→tier2_kev→tier3_ui
+[241] live-target-privesc-20261011-021859-1791685139 path=tier1_laya→tier2_kev→tier3_ui
+[242] live-target-privesc-20261011-021948-1791685188 path=tier0_rule
+[243] live-target-privesc-20261011-022000-1791685200 path=tier0_rule
+[244] live-target-privesc-20261011-022013-1791685213 path=tier0_rule
+[245] live-target-privesc-20261011-022115-1791685275 path=tier0_rule
+[246] live-target-privesc-20261011-022127-1791685287 path=tier0_rule
+[247] live-target-privesc-20261011-022140-1791685300 path=tier1_laya→tier3_ui
+[248] live-target-privesc-20261011-024640-1791686800 path=tier0_rule
+[249] live-target-privesc-20261011-024653-1791686813 path=tier0_rule
+[250] live-target-ssh-20261011-024703-1791686823 path=tier1_laya→tier2_kev→tier3_ui
+[251] live-target-privesc-20261011-024706-1791686826 path=tier1_laya→tier2_kev→tier3_ui
+[252] live-target-privesc-20261011-024755-1791686875 path=tier0_rule
+[253] live-target-privesc-20261011-024807-1791686887 path=tier0_rule
+[254] live-target-privesc-20261011-024820-1791686900 path=tier0_rule
+[255] live-target-privesc-20261011-024832-1791686912 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[256] live-target-privesc-20261011-024921-1791686961 path=tier0_rule
+[257] live-target-privesc-20261011-024934-1791686974 path=tier0_rule
+[258] live-target-privesc-20261011-024946-1791686986 path=tier0_rule
+[259] live-target-privesc-20261011-031546-1791688546 path=tier1_laya→tier2_kev→tier3_ui
+[260] live-target-privesc-20261011-031559-1791688559 path=tier0_rule
+[261] live-target-privesc-20261011-031611-1791688571 path=tier0_rule
+[262] live-target-ssh-20261011-031621-1791688581 path=tier1_laya→tier2_kev→tier3_ui
+[263] live-target-privesc-20261011-031624-1791688584 path=tier1_laya→tier3_ui
+[264] live-target-privesc-20261011-031713-1791688633 path=tier0_rule
+[265] live-target-privesc-20261011-031725-1791688645 path=tier0_rule
+[266] live-target-privesc-20261011-031738-1791688658 path=tier1_laya→tier3_ui
+[267] live-target-privesc-20261011-031840-1791688720 path=tier0_rule
+[268] live-target-privesc-20261011-031852-1791688732 path=tier0_rule
+[269] live-target-privesc-20261011-031905-1791688745 path=tier1_laya→tier2_kev→tier3_ui
+[270] live-target-privesc-20261011-034404-1791690244 path=tier0_rule
+[271] live-target-privesc-20261011-034417-1791690257 path=tier0_rule
+[272] live-target-ssh-20261011-034427-1791690267 path=tier1_laya→tier2_kev→tier3_ui
+[273] live-target-privesc-20261011-034429-1791690269 path=tier1_laya→tier2_kev→tier3_ui
+[274] live-target-privesc-20261011-034518-1791690318 path=tier0_rule
+[275] live-target-privesc-20261011-034531-1791690331 path=tier0_rule
+[276] live-target-privesc-20261011-034543-1791690343 path=tier0_rule
+[277] live-target-privesc-20261011-034645-1791690405 path=tier0_rule
+[278] live-target-privesc-20261011-034657-1791690417 path=tier0_rule
+[279] live-target-privesc-20261011-034710-1791690430 path=tier0_rule
+[280] live-target-privesc-20261011-045657-1791694617 path=tier0_rule
+[281] live-target-privesc-20261011-045710-1791694630 path=tier0_rule
+[282] live-target-ssh-20261011-045720-1791694640 path=tier1_laya→tier2_kev→tier3_ui
+[283] live-target-privesc-20261011-045723-1791694643 path=tier1_laya→tier3_ui
+[284] live-target-privesc-20261011-045813-1791694693 path=tier0_rule
+[285] live-target-privesc-20261011-045826-1791694706 path=tier0_rule
+[286] live-target-privesc-20261011-045838-1791694718 path=tier0_rule
+[287] live-target-privesc-20261011-045940-1791694780 path=tier0_rule
+[288] live-target-privesc-20261011-045952-1791694792 path=tier0_rule
+[289] live-target-privesc-20261011-050004-1791694804 path=tier1_laya→tier3_ui
+[290] live-target-privesc-20261011-052450-1791696290 path=tier0_rule
+[291] live-target-privesc-20261011-052502-1791696302 path=tier0_rule
+[292] live-target-ssh-20261011-052512-1791696312 path=tier1_laya→tier2_kev→tier3_ui
+[293] live-target-privesc-20261011-052515-1791696315 path=tier1_laya→tier2_kev→tier3_ui
+[294] live-target-privesc-20261011-052605-1791696365 path=tier0_rule
+[295] live-target-privesc-20261011-052617-1791696377 path=tier0_rule
+[296] live-target-privesc-20261011-052629-1791696389 path=tier0_rule
+[297] live-target-privesc-20261011-052731-1791696451 path=tier0_rule
+[298] live-target-privesc-20261011-052744-1791696464 path=tier0_rule
+[299] live-target-privesc-20261011-052756-1791696476 path=tier0_rule
+[300] live-target-privesc-20261011-055243-1791697963 path=tier1_laya→tier2_kev→tier3_ui
+[301] live-target-privesc-20261011-055256-1791697976 path=tier0_rule
+[302] live-target-privesc-20261011-055308-1791697988 path=tier0_rule
+[303] live-target-ssh-20261011-055318-1791697998 path=tier1_laya→tier2_kev→tier3_ui
+[304] live-target-privesc-20261011-055320-1791698000 path=tier1_laya→tier2_kev→tier3_ui
+[305] live-target-privesc-20261011-055410-1791698050 path=tier0_rule
+[306] live-target-privesc-20261011-055422-1791698062 path=tier0_rule
+[307] live-target-privesc-20261011-055434-1791698074 path=tier0_rule
+[308] live-target-privesc-20261011-055536-1791698136 path=tier0_rule
+[309] live-target-privesc-20261011-055548-1791698148 path=tier0_rule
+[310] live-target-privesc-20261011-055601-1791698161 path=tier0_rule
+[311] live-target-privesc-20261011-062141-1791699701 path=tier0_rule
+[312] live-target-privesc-20261011-062154-1791699714 path=tier0_rule
+[313] live-target-ssh-20261011-062204-1791699724 path=tier1_laya→tier2_kev→tier3_ui
+[314] live-target-privesc-20261011-062206-1791699726 path=tier1_laya→tier2_kev→tier3_ui
+[315] live-target-privesc-20261011-062256-1791699776 path=tier0_rule
+[316] live-target-privesc-20261011-062308-1791699788 path=tier0_rule
+[317] live-target-privesc-20261011-062321-1791699801 path=tier0_rule
+[318] live-target-privesc-20261011-062423-1791699863 path=tier0_rule
+[319] live-target-privesc-20261011-062435-1791699875 path=tier0_rule
+[320] live-target-privesc-20261011-062448-1791699888 path=tier1_laya→tier3_ui
+[321] live-target-privesc-20261011-064933-1791701373 path=tier1_laya→tier2_kev→tier3_ui
+[322] live-target-privesc-20261011-064946-1791701386 path=tier0_rule
+[323] live-target-privesc-20261011-064958-1791701398 path=tier0_rule
+[324] live-target-ssh-20261011-065008-1791701408 path=tier0_rule
+[325] live-target-privesc-20261011-065011-1791701411 path=tier1_laya→tier2_kev→tier3_ui
+[326] live-target-privesc-20261011-065100-1791701460 path=tier0_rule
+[327] live-target-privesc-20261011-065113-1791701473 path=tier0_rule
+[328] live-target-privesc-20261011-065125-1791701485 path=tier0_rule
+[329] live-target-privesc-20261011-065227-1791701547 path=tier0_rule
+[330] live-target-privesc-20261011-065239-1791701559 path=tier0_rule
+[331] live-target-privesc-20261011-065251-1791701571 path=tier1_laya→tier3_ui
+[332] live-target-privesc-20261011-071644-1791703004 path=tier0_rule
+[333] live-target-privesc-20261011-071657-1791703017 path=tier0_rule
+[334] live-target-privesc-20261011-071710-1791703030 path=tier0_rule
+[335] live-target-ssh-20261011-071720-1791703040 path=tier1_laya→tier2_kev→tier3_ui
+[336] live-target-privesc-20261011-071759-1791703079 path=tier0_rule
+[337] live-target-privesc-20261011-071812-1791703092 path=tier0_rule
+[338] live-target-privesc-20261011-071824-1791703104 path=tier0_rule
+[339] live-target-privesc-20261011-071836-1791703116 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[340] live-target-privesc-20261011-071926-1791703166 path=tier0_rule
+[341] live-target-privesc-20261011-071938-1791703178 path=tier0_rule
+[342] live-target-privesc-20261011-071951-1791703191 path=tier0_rule
+[343] live-target-privesc-20261011-074337-1791704617 path=tier1_laya→tier2_kev→tier3_ui
+[344] live-target-privesc-20261011-074350-1791704630 path=tier0_rule
+[345] live-target-privesc-20261011-074403-1791704643 path=tier0_rule
+[346] live-target-ssh-20261011-074413-1791704653 path=tier0_rule
+[347] live-target-privesc-20261011-074415-1791704655 path=tier1_laya→tier2_kev→tier3_ui
+[348] live-target-privesc-20261011-074504-1791704704 path=tier0_rule
+[349] live-target-privesc-20261011-074517-1791704717 path=tier0_rule
+[350] live-target-privesc-20261011-074529-1791704729 path=tier1_laya→tier3_ui
+[351] live-target-privesc-20261011-074619-1791704779 path=tier1_laya→tier2_kev→tier3_ui
+[352] live-target-privesc-20261011-074631-1791704791 path=tier0_rule
+[353] live-target-privesc-20261011-074644-1791704804 path=tier0_rule
+[354] live-target-privesc-20261011-074656-1791704816 path=tier1_laya→tier2_kev→tier3_ui
+[355] live-target-privesc-20261011-081137-1791706297 path=tier1_laya→tier2_kev→tier3_ui
+[356] live-target-privesc-20261011-081149-1791706309 path=tier0_rule
+[357] live-target-privesc-20261011-081202-1791706322 path=tier0_rule
+[358] live-target-ssh-20261011-081212-1791706332 path=tier1_laya→tier2_kev→tier3_ui
+[359] live-target-privesc-20261011-081215-1791706335 path=tier1_laya→tier2_kev→tier3_ui
+[360] live-target-privesc-20261011-081304-1791706384 path=tier0_rule
+[361] live-target-privesc-20261011-081317-1791706397 path=tier0_rule
+[362] live-target-privesc-20261011-081329-1791706409 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[363] live-target-privesc-20261011-081418-1791706458 path=tier1_laya→tier2_kev→tier3_ui
+[364] live-target-privesc-20261011-081431-1791706471 path=tier0_rule
+[365] live-target-privesc-20261011-081444-1791706484 path=tier0_rule
+[366] live-target-privesc-20261011-081456-1791706496 path=tier1_laya→tier2_kev→tier3_ui
+[367] live-target-privesc-20261011-083835-1791707915 path=tier0_rule
+[368] live-target-privesc-20261011-083847-1791707927 path=tier0_rule
+[369] live-target-ssh-20261011-083857-1791707937 path=tier1_laya→tier2_kev→tier3_ui
+[370] live-target-privesc-20261011-083900-1791707940 path=tier1_laya→tier3_ui
+[371] live-target-privesc-20261011-083950-1791707990 path=tier0_rule
+[372] live-target-privesc-20261011-084002-1791708002 path=tier0_rule
+[373] live-target-privesc-20261011-084014-1791708014 path=tier0_rule
+[374] live-target-privesc-20261011-084027-1791708027 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[375] live-target-privesc-20261011-084116-1791708076 path=tier0_rule
+[376] live-target-privesc-20261011-084128-1791708088 path=tier0_rule
+[377] live-target-privesc-20261011-084141-1791708101 path=tier0_rule
+[378] live-target-privesc-20261011-090521-1791709521 path=tier1_laya→tier2_kev→tier3_ui
+[379] live-target-privesc-20261011-090533-1791709533 path=tier0_rule
+[380] live-target-privesc-20261011-090546-1791709546 path=tier0_rule
+[381] live-target-ssh-20261011-090556-1791709556 path=tier1_laya→tier2_kev→tier3_ui
+[382] live-target-privesc-20261011-090558-1791709558 path=tier1_laya→tier3_ui
+[383] live-target-privesc-20261011-090648-1791709608 path=tier0_rule
+[384] live-target-privesc-20261011-090701-1791709621 path=tier0_rule
+[385] live-target-privesc-20261011-090713-1791709633 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[386] live-target-privesc-20261011-090802-1791709682 path=tier1_laya→tier2_kev→tier3_ui
+[387] live-target-privesc-20261011-090815-1791709695 path=tier0_rule
+[388] live-target-privesc-20261011-090827-1791709707 path=tier0_rule
+[389] live-target-privesc-20261011-090839-1791709719 path=tier1_laya→tier2_kev→tier3_ui
+[390] live-target-privesc-20261011-093341-1791711221 path=tier0_rule
+[391] live-target-privesc-20261011-093353-1791711233 path=tier0_rule
+[392] live-target-privesc-20261011-093406-1791711246 path=tier0_rule
+[393] live-target-ssh-20261011-093416-1791711256 path=tier1_laya→tier2_kev→tier3_ui
+[394] live-target-privesc-20261011-093418-1791711258 path=tier1_laya→tier2_kev→tier3_ui
+[395] live-target-privesc-20261011-093456-1791711296 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[396] live-target-privesc-20261011-093509-1791711309 path=tier0_rule
+[397] live-target-privesc-20261011-093521-1791711321 path=tier0_rule
+[398] live-target-privesc-20261011-093533-1791711333 path=tier1_laya→tier2_kev→tier2_unavailable→tier3_ui [tier2_unavailable]
+[399] live-target-privesc-20261011-093623-1791711383 path=tier1_laya→tier2_kev→tier3_ui
+[400] live-target-privesc-20261011-093636-1791711396 path=tier0_rule
+[401] live-target-privesc-20261011-093648-1791711408 path=tier0_rule
+[402] live-target-privesc-20261011-093700-1791711420 path=tier1_laya→tier2_kev→tier3_ui
+[403] live-target-privesc-20261011-100204-1791712924 path=tier0_rule
+[404] live-target-privesc-20261011-100217-1791712937 path=tier0_rule
+[405] live-target-ssh-20261011-100227-1791712947 path=tier1_laya→tier2_kev→tier3_ui
+[406] live-target-privesc-20261011-100229-1791712949 path=tier1_laya→tier3_ui
+[kev] serve 在线 → Tier2 可用: http://127.0.0.1:8023
+<pipeline>/tier1_laya.py:42: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using temperature[1]=9.042235374450684 -> 5, temperature[2]=9.223044395446777 -> 5. Treat confidence from the affected entries as uncalibrated.
+  self.agent = Agent(CKPT, device=device)
+[laya] loaded in 20.4s (CPU)
+[online] tail <repo>/runtime/events poll=2.0s 已消费 590 窗（幂等）
+[warn] tokenizer 不可用(We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.
+Check your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.),退回字符估算
+[1] live-target-ssh-20261012-021553-1791771353 path=tier1_laya→tier2_kev→tier3_ui

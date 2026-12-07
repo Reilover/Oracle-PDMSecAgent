@@ -1,0 +1,936 @@
+{
+ "suite_integrity": {
+  "train.jsonl": {
+   "records": 15041,
+   "sha256_match": true
+  },
+  "calibration.jsonl": {
+   "records": 55,
+   "sha256_match": true
+  },
+  "development.jsonl": {
+   "records": 55,
+   "sha256_match": true
+  },
+  "test.jsonl": {
+   "records": 439,
+   "sha256_match": true
+  }
+ },
+ "train_by_source": {
+  "sg4": 9162,
+  "ait": 3950,
+  "linuxapt": 23,
+  "soc": 1906
+ },
+ "train_attack_tactic_support": {
+  "credential_access": 2887,
+  "execution": 1354,
+  "initial_access": 317,
+  "reconnaissance": 1024,
+  "exfiltration": 444,
+  "privilege_escalation": 91,
+  "command_and_control": 299,
+  "discovery": 181
+ },
+ "train_source_tactic": {
+  "ait|benign": 2424,
+  "ait|execution": 9,
+  "ait|exfiltration": 444,
+  "ait|initial_access": 14,
+  "ait|privilege_escalation": 35,
+  "ait|reconnaissance": 1024,
+  "linuxapt|benign": 20,
+  "linuxapt|execution": 3,
+  "sg4|benign": 6000,
+  "sg4|credential_access": 2268,
+  "sg4|execution": 838,
+  "sg4|initial_access": 56,
+  "soc|command_and_control": 299,
+  "soc|credential_access": 619,
+  "soc|discovery": 181,
+  "soc|execution": 504,
+  "soc|initial_access": 247,
+  "soc|privilege_escalation": 56
+ },
+ "tactic_tier": {
+  "reconnaissance": {
+   "windows": 1024,
+   "tier": "strong(>=500)"
+  },
+  "initial_access": {
+   "windows": 317,
+   "tier": "weak(100-499)"
+  },
+  "execution": {
+   "windows": 1354,
+   "tier": "strong(>=500)"
+  },
+  "persistence": {
+   "windows": 0,
+   "tier": "zero(0)"
+  },
+  "privilege_escalation": {
+   "windows": 91,
+   "tier": "sparse(1-99)"
+  },
+  "defense_evasion": {
+   "windows": 0,
+   "tier": "zero(0)"
+  },
+  "credential_access": {
+   "windows": 2887,
+   "tier": "strong(>=500)"
+  },
+  "discovery": {
+   "windows": 181,
+   "tier": "weak(100-499)"
+  },
+  "command_and_control": {
+   "windows": 299,
+   "tier": "weak(100-499)"
+  },
+  "exfiltration": {
+   "windows": 444,
+   "tier": "weak(100-499)"
+  }
+ },
+ "train_log_evidence": {
+  "T1-kev4B": {
+   "path": "<repo>/lab/experiments/oracle/T1-KEV4B/round3-v3/train2.log",
+   "missing": false,
+   "lines": [
+    "15041 training requests (holdout=[]), questions by type {'choice': 30082, 'noul': 15041, 'score': 15041}"
+   ]
+  },
+  "T2-kev08": {
+   "path": "<repo>/lab/experiments/oracle/T2-KEV08/train-log/train_v3.log",
+   "missing": false,
+   "lines": [
+    "15041 training requests (holdout=[]), questions by type {'choice': 30082, 'noul': 15041, 'score': 15041}"
+   ]
+  },
+  "T3-nanojev": {
+   "path": "<repo>/lab/experiments/oracle/T3-NANOJEV/train-log-v3/train.log",
+   "missing": false,
+   "lines": [
+    "{'train': 60164, 'dev': 220, 'calibration': 220, 'test': 1756} total questions 62360"
+   ],
+   "data_manifest": {
+    "source_suite": "lab/experiments/oracle/suites/oracle-v3",
+    "train_records": 15041,
+    "train_sha256": "ab71754f69f974c1947e1f709c61c0bd3b99d31ea022e0e27286857e1ec1cfc6",
+    "rescan_by_source": {
+     "sg4": 9162,
+     "ait": 3950,
+     "linuxapt": 23,
+     "soc": 1906
+    },
+    "rescan_c2_windows": 299,
+    "rescan_exfil_windows": 444,
+    "distribution_matches_oracle_v3_train": true
+   }
+  },
+  "T4-laya": {
+   "path": "<repo>/lab/experiments/oracle/T4-LAYA/laya-oracle-v3/stdout.log",
+   "missing": false,
+   "lines": [
+    "start: 60164 train items, 220 calib items, 4 epochs, 3760 updates planned"
+   ],
+   "training_summary": {
+    "n_train": 60164,
+    "n_calib": 220
+   }
+  }
+ },
+ "data_lineage": {
+  "oracle_v3_train_sha256": "e770a4ed61624a4e77f0e4a50029e8ded8666798e942048e1372b24ad2f2b019",
+  "t3_manifest_source_suite": "lab/experiments/oracle/suites/oracle-v3",
+  "t3_distribution_matches_oracle_v3_train": true,
+  "note": "T1/T2 日志记录 15041 training requests (= manifest records)；T3 记录 train 60164 questions 且其转换后文件逐行重扫的 source/tactic 分布与 oracle-v3 train 完全一致（sha 不同仅因 T3 用自有 id/gold/metadata 格式重打包）；T4 记录 60164 train items (= manifest questions)。"
+ },
+ "camlds_tiered": {
+  "kev-4B": {
+   "n_ok": 551,
+   "by_tier": {
+    "sparse(1-99)": {
+     "n": 52,
+     "recall": 0.0385
+    },
+    "strong(>=500)": {
+     "n": 203,
+     "recall": 0.6108
+    },
+    "weak(100-499)": {
+     "n": 198,
+     "recall": 0.0303
+    },
+    "zero(0)": {
+     "n": 98,
+     "recall": 0.0
+    }
+   },
+   "by_class": {
+    "command_and_control": {
+     "n": 37,
+     "recall": 0.0
+    },
+    "credential_access": {
+     "n": 31,
+     "recall": 0.0968
+    },
+    "defense_evasion": {
+     "n": 65,
+     "recall": 0.0
+    },
+    "discovery": {
+     "n": 127,
+     "recall": 0.0472
+    },
+    "execution": {
+     "n": 104,
+     "recall": 0.6923
+    },
+    "exfiltration": {
+     "n": 7,
+     "recall": 0.0
+    },
+    "initial_access": {
+     "n": 27,
+     "recall": 0.0
+    },
+    "persistence": {
+     "n": 33,
+     "recall": 0.0
+    },
+    "privilege_escalation": {
+     "n": 52,
+     "recall": 0.0385
+    },
+    "reconnaissance": {
+     "n": 68,
+     "recall": 0.7206
+    }
+   }
+  },
+  "kev-0.8B": {
+   "n_ok": 551,
+   "by_tier": {
+    "sparse(1-99)": {
+     "n": 52,
+     "recall": 0.0192
+    },
+    "strong(>=500)": {
+     "n": 203,
+     "recall": 0.1626
+    },
+    "weak(100-499)": {
+     "n": 198,
+     "recall": 0.0
+    },
+    "zero(0)": {
+     "n": 98,
+     "recall": 0.0
+    }
+   },
+   "by_class": {
+    "command_and_control": {
+     "n": 37,
+     "recall": 0.0
+    },
+    "credential_access": {
+     "n": 31,
+     "recall": 0.0323
+    },
+    "defense_evasion": {
+     "n": 65,
+     "recall": 0.0
+    },
+    "discovery": {
+     "n": 127,
+     "recall": 0.0
+    },
+    "execution": {
+     "n": 104,
+     "recall": 0.0
+    },
+    "exfiltration": {
+     "n": 7,
+     "recall": 0.0
+    },
+    "initial_access": {
+     "n": 27,
+     "recall": 0.0
+    },
+    "persistence": {
+     "n": 33,
+     "recall": 0.0
+    },
+    "privilege_escalation": {
+     "n": 52,
+     "recall": 0.0192
+    },
+    "reconnaissance": {
+     "n": 68,
+     "recall": 0.4706
+    }
+   }
+  },
+  "laya": {
+   "n_ok": 562,
+   "by_tier": {
+    "sparse(1-99)": {
+     "n": 53,
+     "recall": 0.0943
+    },
+    "strong(>=500)": {
+     "n": 210,
+     "recall": 0.1381
+    },
+    "weak(100-499)": {
+     "n": 201,
+     "recall": 0.005
+    },
+    "zero(0)": {
+     "n": 98,
+     "recall": 0.0
+    }
+   },
+   "by_class": {
+    "command_and_control": {
+     "n": 37,
+     "recall": 0.0
+    },
+    "credential_access": {
+     "n": 31,
+     "recall": 0.0
+    },
+    "defense_evasion": {
+     "n": 65,
+     "recall": 0.0
+    },
+    "discovery": {
+     "n": 130,
+     "recall": 0.0
+    },
+    "execution": {
+     "n": 104,
+     "recall": 0.0
+    },
+    "exfiltration": {
+     "n": 7,
+     "recall": 0.0
+    },
+    "initial_access": {
+     "n": 27,
+     "recall": 0.037
+    },
+    "persistence": {
+     "n": 33,
+     "recall": 0.0
+    },
+    "privilege_escalation": {
+     "n": 53,
+     "recall": 0.0943
+    },
+    "reconnaissance": {
+     "n": 75,
+     "recall": 0.3867
+    }
+   }
+  },
+  "NanoJev": {
+   "n_ok": 551,
+   "by_tier": {
+    "sparse(1-99)": {
+     "n": 52,
+     "recall": 0.0
+    },
+    "strong(>=500)": {
+     "n": 203,
+     "recall": 0.0887
+    },
+    "weak(100-499)": {
+     "n": 198,
+     "recall": 0.0
+    },
+    "zero(0)": {
+     "n": 98,
+     "recall": 0.0
+    }
+   },
+   "by_class": {
+    "command_and_control": {
+     "n": 37,
+     "recall": 0.0
+    },
+    "credential_access": {
+     "n": 31,
+     "recall": 0.0
+    },
+    "defense_evasion": {
+     "n": 65,
+     "recall": 0.0
+    },
+    "discovery": {
+     "n": 127,
+     "recall": 0.0
+    },
+    "execution": {
+     "n": 104,
+     "recall": 0.0
+    },
+    "exfiltration": {
+     "n": 7,
+     "recall": 0.0
+    },
+    "initial_access": {
+     "n": 27,
+     "recall": 0.0
+    },
+    "persistence": {
+     "n": 33,
+     "recall": 0.0
+    },
+    "privilege_escalation": {
+     "n": 52,
+     "recall": 0.0
+    },
+    "reconnaissance": {
+     "n": 68,
+     "recall": 0.2647
+    }
+   }
+  }
+ },
+ "batch1": {
+  "files": 1330,
+  "windows": 1330
+ },
+ "leakage_scan": {
+  "fingerprint_def": "sha256(state-text[:64]) for train / sha256(json-dumps(state)[:64]) for batch1 (rendering-dependent)",
+  "fingerprint_hits_in_train": 0,
+  "batch1_window_id_overlap_with_train_ids": 0,
+  "batch1_time_range_overlap_with_train_states": 0,
+  "batch1_firstline_content_hits_in_train_blob": 0,
+  "batch1_firstline_checked": 1138,
+  "batch1_total_windows": 1330,
+  "verdict": "zero-leakage"
+ },
+ "label_spotcheck": {
+  "ait_exfiltration": {
+   "pool_size": 444,
+   "checked": 10,
+   "mismatches": 0,
+   "error_rate": 0.0,
+   "detail": [
+    {
+     "id": "ait-fox-m0056",
+     "question_labels": {
+      "tactic": "exfiltration",
+      "severity": 2,
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "labels_full": {
+      "tactic": "exfiltration",
+      "severity": "high",
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "consistent": true
+    },
+    {
+     "id": "ait-fox-m0124",
+     "question_labels": {
+      "tactic": "exfiltration",
+      "severity": 2,
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "labels_full": {
+      "tactic": "exfiltration",
+      "severity": "high",
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "consistent": true
+    },
+    {
+     "id": "ait-fox-m0173",
+     "question_labels": {
+      "tactic": "exfiltration",
+      "severity": 2,
+      "urgent": false,
+      "action": "block_ip"
+     },
+     "labels_full": {
+      "tactic": "exfiltration",
+      "severity": "high",
+      "urgent": false,
+      "action": "block_ip"
+     },
+     "consistent": true
+    },
+    {
+     "id": "ait-harrison-m0065",
+     "question_labels": {
+      "tactic": "exfiltration",
+      "severity": 2,
+      "urgent": false,
+      "action": "block_ip"
+     },
+     "labels_full": {
+      "tactic": "exfiltration",
+      "severity": "high",
+      "urgent": false,
+      "action": "block_ip"
+     },
+     "consistent": true
+    },
+    {
+     "id": "ait-harrison-m0123",
+     "question_labels": {
+      "tactic": "exfiltration",
+      "severity": 2,
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "labels_full": {
+      "tactic": "exfiltration",
+      "severity": "high",
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "consistent": true
+    },
+    {
+     "id": "ait-russellmitchell-m0019",
+     "question_labels": {
+      "tactic": "exfiltration",
+      "severity": 2,
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "labels_full": {
+      "tactic": "exfiltration",
+      "severity": "high",
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "consistent": true
+    },
+    {
+     "id": "ait-russellmitchell-m0119",
+     "question_labels": {
+      "tactic": "exfiltration",
+      "severity": 2,
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "labels_full": {
+      "tactic": "exfiltration",
+      "severity": "high",
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "consistent": true
+    },
+    {
+     "id": "ait-santos-m0035",
+     "question_labels": {
+      "tactic": "exfiltration",
+      "severity": 2,
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "labels_full": {
+      "tactic": "exfiltration",
+      "severity": "high",
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "consistent": true
+    },
+    {
+     "id": "ait-santos-m0175",
+     "question_labels": {
+      "tactic": "exfiltration",
+      "severity": 2,
+      "urgent": false,
+      "action": "block_ip"
+     },
+     "labels_full": {
+      "tactic": "exfiltration",
+      "severity": "high",
+      "urgent": false,
+      "action": "block_ip"
+     },
+     "consistent": true
+    },
+    {
+     "id": "ait-wheeler-m0037",
+     "question_labels": {
+      "tactic": "exfiltration",
+      "severity": 2,
+      "urgent": false,
+      "action": "block_ip"
+     },
+     "labels_full": {
+      "tactic": "exfiltration",
+      "severity": "high",
+      "urgent": false,
+      "action": "block_ip"
+     },
+     "consistent": true
+    }
+   ]
+  },
+  "soc_command_and_control": {
+   "pool_size": 299,
+   "checked": 9,
+   "mismatches": 0,
+   "error_rate": 0.0,
+   "detail": [
+    {
+     "id": "soc-000081",
+     "question_labels": {
+      "tactic": "command_and_control",
+      "severity": 2,
+      "urgent": true,
+      "action": "monitor"
+     },
+     "labels_full": {
+      "tactic": "command_and_control",
+      "severity": "high",
+      "urgent": true,
+      "action": "monitor"
+     },
+     "consistent": true
+    },
+    {
+     "id": "soc-000213",
+     "question_labels": {
+      "tactic": "command_and_control",
+      "severity": 1,
+      "urgent": false,
+      "action": "monitor"
+     },
+     "labels_full": {
+      "tactic": "command_and_control",
+      "severity": "medium",
+      "urgent": false,
+      "action": "monitor"
+     },
+     "consistent": true
+    },
+    {
+     "id": "soc-000362",
+     "question_labels": {
+      "tactic": "command_and_control",
+      "severity": 2,
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "labels_full": {
+      "tactic": "command_and_control",
+      "severity": "high",
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "consistent": true
+    },
+    {
+     "id": "soc-000569",
+     "question_labels": {
+      "tactic": "command_and_control",
+      "severity": 3,
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "labels_full": {
+      "tactic": "command_and_control",
+      "severity": "critical",
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "consistent": true
+    },
+    {
+     "id": "soc-000683",
+     "question_labels": {
+      "tactic": "command_and_control",
+      "severity": 3,
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "labels_full": {
+      "tactic": "command_and_control",
+      "severity": "critical",
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "consistent": true
+    },
+    {
+     "id": "soc-001003",
+     "question_labels": {
+      "tactic": "command_and_control",
+      "severity": 2,
+      "urgent": true,
+      "action": "monitor"
+     },
+     "labels_full": {
+      "tactic": "command_and_control",
+      "severity": "high",
+      "urgent": true,
+      "action": "monitor"
+     },
+     "consistent": true
+    },
+    {
+     "id": "soc-001258",
+     "question_labels": {
+      "tactic": "command_and_control",
+      "severity": 2,
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "labels_full": {
+      "tactic": "command_and_control",
+      "severity": "high",
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "consistent": true
+    },
+    {
+     "id": "soc-001578",
+     "question_labels": {
+      "tactic": "command_and_control",
+      "severity": 2,
+      "urgent": true,
+      "action": "monitor"
+     },
+     "labels_full": {
+      "tactic": "command_and_control",
+      "severity": "high",
+      "urgent": true,
+      "action": "monitor"
+     },
+     "consistent": true
+    },
+    {
+     "id": "soc-002057",
+     "question_labels": {
+      "tactic": "command_and_control",
+      "severity": 2,
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "labels_full": {
+      "tactic": "command_and_control",
+      "severity": "high",
+      "urgent": true,
+      "action": "block_ip"
+     },
+     "consistent": true
+    }
+   ]
+  }
+ },
+ "tau_derivation": {
+  "unit_note": "window: tactic-conf gate, mishandled = any of 4 tasks wrong; question: per-question",
+  "calib_windows": 55,
+  "calib_questions": 220,
+  "deploy_temperature": 2.0467,
+  "mishandling<=5%": {
+   "window": {
+    "tau": 0.9896,
+    "calib_automation_rate": 0.0182,
+    "calib_empirical_mishandling": 0.0
+   },
+   "question": {
+    "tau": null,
+    "calib_automation_rate": 0.0,
+    "calib_empirical_mishandling": 0.0
+   }
+  },
+  "mishandling<=2%": {
+   "window": {
+    "tau": 0.9896,
+    "calib_automation_rate": 0.0182,
+    "calib_empirical_mishandling": 0.0
+   },
+   "question": {
+    "tau": null,
+    "calib_automation_rate": 0.0,
+    "calib_empirical_mishandling": 0.0
+   }
+  }
+ },
+ "test_risk_coverage": {
+  "kev-4B": {
+   "raw_T1": {
+    "windows": 439,
+    "window_coverage@1%/2%/5%": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "window_risk_at_full_coverage": 0.3713,
+    "tactic_q_coverage@1%/2%/5%": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "tactic_risk_at_full_coverage": 0.1503,
+    "empirical_window_tau@5%/2%": [
+     null,
+     null
+    ]
+   },
+   "methodA_T": {
+    "windows": 439,
+    "window_coverage@1%/2%/5%": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "window_risk_at_full_coverage": 0.3713,
+    "tactic_q_coverage@1%/2%/5%": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "tactic_risk_at_full_coverage": 0.1503,
+    "empirical_window_tau@5%/2%": [
+     null,
+     null
+    ]
+   }
+  },
+  "kev-0.8B": {
+   "raw_T1": {
+    "windows": 439,
+    "window_coverage@1%/2%/5%": [
+     0.0023,
+     0.0023,
+     0.0023
+    ],
+    "window_risk_at_full_coverage": 0.4055,
+    "tactic_q_coverage@1%/2%/5%": [
+     0.0046,
+     0.0046,
+     0.0046
+    ],
+    "tactic_risk_at_full_coverage": 0.2369,
+    "empirical_window_tau@5%/2%": [
+     1.0,
+     1.0
+    ]
+   },
+   "methodA_T": {
+    "windows": 439,
+    "window_coverage@1%/2%/5%": [
+     0.0023,
+     0.0023,
+     0.0023
+    ],
+    "window_risk_at_full_coverage": 0.4055,
+    "tactic_q_coverage@1%/2%/5%": [
+     0.0114,
+     0.0114,
+     0.0114
+    ],
+    "tactic_risk_at_full_coverage": 0.2369,
+    "empirical_window_tau@5%/2%": [
+     0.9972,
+     0.9972
+    ]
+   }
+  }
+ },
+ "tier_routing": {
+  "kev-4B": {
+   "tau_auto": 0.9896,
+   "tau_human_band_low": 0.9896,
+   "tier1_rule_auto_share": 0.0205,
+   "tier2_human_share": 0.0,
+   "tier3_queue_share": 0.9795,
+   "tier1_empirical_mishandling": 1.0
+  },
+  "kev-0.8B": {
+   "tau_auto": 0.9896,
+   "tau_human_band_low": 0.9896,
+   "tier1_rule_auto_share": 0.0569,
+   "tier2_human_share": 0.0,
+   "tier3_queue_share": 0.9431,
+   "tier1_empirical_mishandling": 0.8
+  }
+ },
+ "test_calibration": {
+  "kev-4B": {
+   "temperature_methodA": 2.0467,
+   "raw_T1": {
+    "n": 1756,
+    "ECE10_eqwidth": 0.1504,
+    "ECE15_eqfreq": 0.1481,
+    "ECE10_eqfreq": 0.1522,
+    "ECE20_eqfreq": 0.1532,
+    "NLL": 1.2644,
+    "Brier": 0.3925
+   },
+   "methodA_T": {
+    "n": 1756,
+    "ECE10_eqwidth": 0.1769,
+    "ECE15_eqfreq": 0.184,
+    "ECE10_eqfreq": 0.184,
+    "ECE20_eqfreq": 0.184,
+    "NLL": 0.8701,
+    "Brier": 0.4086
+   },
+   "AURC_raw": 0.2831,
+   "AURC_methodA": 0.2876,
+   "reliability_raw": null
+  },
+  "kev-0.8B": {
+   "temperature_methodA": 1.9097,
+   "raw_T1": {
+    "n": 1756,
+    "ECE10_eqwidth": 0.1643,
+    "ECE15_eqfreq": 0.1632,
+    "ECE10_eqfreq": 0.1606,
+    "ECE20_eqfreq": 0.1619,
+    "NLL": 1.3616,
+    "Brier": 0.4596
+   },
+   "methodA_T": {
+    "n": 1756,
+    "ECE10_eqwidth": 0.1143,
+    "ECE15_eqfreq": 0.1156,
+    "ECE10_eqfreq": 0.1147,
+    "ECE20_eqfreq": 0.1148,
+    "NLL": 0.9513,
+    "Brier": 0.4452
+   },
+   "AURC_raw": 0.2757,
+   "AURC_methodA": 0.287,
+   "reliability_raw": null
+  }
+ },
+ "aurc_probe": {
+  "kev-4B": {
+   "calib_n": 220,
+   "AURC_raw": 0.1941,
+   "AURC_T2.0467": 0.1875,
+   "delta": -0.0066
+  },
+  "kev-0.8B": {
+   "calib_n": 220,
+   "AURC_raw": 0.158,
+   "AURC_T1.9097": 0.1695,
+   "delta": 0.0115
+  }
+ }
+}

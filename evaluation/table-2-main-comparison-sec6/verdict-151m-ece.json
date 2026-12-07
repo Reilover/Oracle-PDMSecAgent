@@ -1,0 +1,14 @@
+{
+ "n_windows": 439,
+ "tactic_acc": 0.0,
+ "urgent_acc": 0.1481,
+ "severity_acc": 0.6606,
+ "action_acc": 0.1481,
+ "exact_acc": 0.0,
+ "ece_tactic": 0.3417,
+ "mean_conf_tactic": 0.3417,
+ "ece_urgent": 0.2188,
+ "mean_conf_urgent": 0.3668,
+ "ece_action": 0.3381,
+ "mean_conf_action": 0.4148
+}

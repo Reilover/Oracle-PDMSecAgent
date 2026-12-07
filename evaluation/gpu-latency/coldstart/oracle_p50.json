@@ -1,0 +1,38 @@
+{
+ "kev08-oracle": {
+  "method": "kev08-oracle",
+  "n": 150,
+  "p50_ms": 114.1,
+  "p95_ms": 132.8
+ },
+ "kev4b-oracle": {
+  "method": "kev4b-oracle",
+  "n": 149,
+  "p50_ms": 173.2,
+  "p95_ms": 189.0
+ },
+ "nanojev-oracle": {
+  "method": "nanojev-oracle",
+  "load_s": 9.7,
+  "n": 150,
+  "p50_ms": 151.4,
+  "p95_ms": 160.2
+ },
+ "kev4b-zs-fresh": {
+  "method": "kev4b-zs-fresh",
+  "n": 149,
+  "p50_ms": 172.5,
+  "p95_ms": 187.7
+ },
+ "laya-zs-bf16": {
+  "method": "laya-zs-bf16",
+  "load_s": 4.7,
+  "n": 149,
+  "p50_ms": 24.7,
+  "p95_ms": 27.6
+ },
+ "laya-oracle": {
+  "method": "laya-oracle",
+  "note": "adopted from LAYA-FAMILY zeroshot_ours_v3.jsonl: 439 windows, Agent cuda, P50 25ms"
+ }
+}

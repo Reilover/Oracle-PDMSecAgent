@@ -1,0 +1,547 @@
+{
+  "epoch_selection": {
+    "per_epoch_dev": {
+      "1": {
+        "split": "dev-ep1",
+        "n_windows": 55,
+        "acc": {
+          "tactic": 0.6364,
+          "urgent": 0.7636,
+          "severity": 0.6364,
+          "action": 0.6727
+        },
+        "exact": 0.6182,
+        "attack_benign": {
+          "n_benign": 37,
+          "n_attack": 18,
+          "benign_share": 0.6727,
+          "exact_benign": 0.9189,
+          "exact_attack": 0.0,
+          "tactic_acc_benign": 0.9189,
+          "tactic_acc_attack": 0.0556
+        },
+        "tactic_ece15_eqfreq": {
+          "raw": 0.313,
+          "tempered_methodB": 0.313
+        },
+        "pred_tactic_top": [
+          [
+            "benign",
+            49
+          ],
+          [
+            "credential_access",
+            3
+          ],
+          [
+            "reconnaissance",
+            3
+          ]
+        ],
+        "pred_tactic_benign_share": 0.8909,
+        "p50_ms": 318.1,
+        "p90_ms": 422.5,
+        "mean_ms": 417.4
+      },
+      "2": {
+        "split": "dev-ep2",
+        "n_windows": 55,
+        "acc": {
+          "tactic": 0.5636,
+          "urgent": 0.7455,
+          "severity": 0.6182,
+          "action": 0.5455
+        },
+        "exact": 0.4364,
+        "attack_benign": {
+          "n_benign": 37,
+          "n_attack": 18,
+          "benign_share": 0.6727,
+          "exact_benign": 0.6486,
+          "exact_attack": 0.0,
+          "tactic_acc_benign": 0.7568,
+          "tactic_acc_attack": 0.1667
+        },
+        "tactic_ece15_eqfreq": {
+          "raw": 0.2882,
+          "tempered_methodB": 0.2882
+        },
+        "pred_tactic_top": [
+          [
+            "benign",
+            39
+          ],
+          [
+            "credential_access",
+            9
+          ],
+          [
+            "privilege_escalation",
+            4
+          ]
+        ],
+        "pred_tactic_benign_share": 0.7091,
+        "p50_ms": 326.2,
+        "p90_ms": 389.6,
+        "mean_ms": 408.9
+      },
+      "3": {
+        "split": "dev-ep3",
+        "n_windows": 55,
+        "acc": {
+          "tactic": 0.4545,
+          "urgent": 0.7455,
+          "severity": 0.4545,
+          "action": 0.3273
+        },
+        "exact": 0.1818,
+        "attack_benign": {
+          "n_benign": 37,
+          "n_attack": 18,
+          "benign_share": 0.6727,
+          "exact_benign": 0.2703,
+          "exact_attack": 0.0,
+          "tactic_acc_benign": 0.5676,
+          "tactic_acc_attack": 0.2222
+        },
+        "tactic_ece15_eqfreq": {
+          "raw": 0.4085,
+          "tempered_methodB": 0.4085
+        },
+        "pred_tactic_top": [
+          [
+            "benign",
+            29
+          ],
+          [
+            "credential_access",
+            11
+          ],
+          [
+            "execution",
+            5
+          ]
+        ],
+        "pred_tactic_benign_share": 0.5273,
+        "p50_ms": 371.5,
+        "p90_ms": 461.8,
+        "mean_ms": 453.2
+      }
+    },
+    "selected_epoch": 1,
+    "criterion": "development exact (tie -> tactic acc)"
+  },
+  "temperature": {
+    "methodB": {
+      "T": 1.381912879967776,
+      "fit": {
+        "aggregation": "micro",
+        "points": 121
+      },
+      "fit_split": "calibration (55 windows x 4 questions = 220 rows, micro-NLL)"
+    },
+    "native_calibrator_per_k": {
+      "tactic": 2.8039,
+      "urgent": 5.0069,
+      "severity": 3.056,
+      "action": 1.6668
+    },
+    "native_calibrator_source": "artifacts/v2/calibrator.json (banking 校准, 全局 T=2.8039, per_k)"
+  },
+  "final": {
+    "development": {
+      "split": "development",
+      "n_windows": 55,
+      "acc": {
+        "tactic": 0.6364,
+        "urgent": 0.7636,
+        "severity": 0.6364,
+        "action": 0.6727
+      },
+      "exact": 0.6182,
+      "attack_benign": {
+        "n_benign": 37,
+        "n_attack": 18,
+        "benign_share": 0.6727,
+        "exact_benign": 0.9189,
+        "exact_attack": 0.0,
+        "tactic_acc_benign": 0.9189,
+        "tactic_acc_attack": 0.0556
+      },
+      "tactic_ece15_eqfreq": {
+        "raw": 0.313,
+        "tempered_methodB": 0.2788,
+        "native_calibrator": 0.2803
+      },
+      "pred_tactic_top": [
+        [
+          "benign",
+          49
+        ],
+        [
+          "credential_access",
+          3
+        ],
+        [
+          "reconnaissance",
+          3
+        ]
+      ],
+      "pred_tactic_benign_share": 0.8909,
+      "p50_ms": 318.1,
+      "p90_ms": 422.5,
+      "mean_ms": 417.4,
+      "nll": {
+        "raw": 1.1589,
+        "tempered_methodB": 0.9827,
+        "native_calibrator": 1.0272
+      }
+    },
+    "test": {
+      "split": "test",
+      "n_windows": 439,
+      "acc": {
+        "tactic": 0.6948,
+        "urgent": 0.7722,
+        "severity": 0.6629,
+        "action": 0.6902
+      },
+      "exact": 0.656,
+      "attack_benign": {
+        "n_benign": 299,
+        "n_attack": 140,
+        "benign_share": 0.6811,
+        "exact_benign": 0.9565,
+        "exact_attack": 0.0143,
+        "tactic_acc_benign": 0.9565,
+        "tactic_acc_attack": 0.1357
+      },
+      "tactic_ece15_eqfreq": {
+        "raw": 0.2342,
+        "tempered_methodB": 0.191,
+        "native_calibrator": 0.3538
+      },
+      "pred_tactic_top": [
+        [
+          "benign",
+          400
+        ],
+        [
+          "credential_access",
+          29
+        ],
+        [
+          "reconnaissance",
+          10
+        ]
+      ],
+      "pred_tactic_benign_share": 0.9112,
+      "p50_ms": 254.8,
+      "p90_ms": 301.2,
+      "mean_ms": 262.0,
+      "nll": {
+        "raw": 1.0047,
+        "tempered_methodB": 0.8699,
+        "native_calibrator": 0.9614
+      }
+    },
+    "calibration": {
+      "split": "calibration",
+      "n_windows": 55,
+      "acc": {
+        "tactic": 0.8,
+        "urgent": 0.8545,
+        "severity": 0.7818,
+        "action": 0.7818
+      },
+      "exact": 0.7818,
+      "attack_benign": {
+        "n_benign": 43,
+        "n_attack": 12,
+        "benign_share": 0.7818,
+        "exact_benign": 1.0,
+        "exact_attack": 0.0,
+        "tactic_acc_benign": 1.0,
+        "tactic_acc_attack": 0.0833
+      },
+      "tactic_ece15_eqfreq": {
+        "raw": 0.1856,
+        "tempered_methodB": 0.1856
+      },
+      "pred_tactic_top": [
+        [
+          "benign",
+          54
+        ],
+        [
+          "credential_access",
+          1
+        ]
+      ],
+      "pred_tactic_benign_share": 0.9818,
+      "p50_ms": 283.9,
+      "p90_ms": 342.0,
+      "mean_ms": 291.0
+    }
+  },
+  "exact_bootstrap_test": {
+    "mean": 0.656,
+    "ci95": [
+      0.6128,
+      0.6993
+    ],
+    "samples": 1000,
+    "seed": 0,
+    "unit": "window"
+  },
+  "exact_bootstrap_dev": {
+    "mean": 0.6182,
+    "ci95": [
+      0.4909,
+      0.7455
+    ],
+    "samples": 1000,
+    "seed": 0,
+    "unit": "window"
+  },
+  "zeroshot_reference": {
+    "test": {
+      "split": "zeroshot-test",
+      "n_windows": 439,
+      "acc": {
+        "tactic": 0.0,
+        "urgent": 0.1481,
+        "severity": 0.6606,
+        "action": 0.1481
+      },
+      "exact": 0.0,
+      "attack_benign": {
+        "n_benign": 299,
+        "n_attack": 140,
+        "benign_share": 0.6811,
+        "exact_benign": 0.0,
+        "exact_attack": 0.0,
+        "tactic_acc_benign": 0.0,
+        "tactic_acc_attack": 0.0
+      },
+      "tactic_ece15_eqfreq": {
+        "raw_from_selected_prob_post_native_cal": 0.3417
+      },
+      "pred_tactic_top": [
+        [
+          "reconnaissance",
+          438
+        ],
+        [
+          "exfiltration",
+          1
+        ]
+      ],
+      "pred_tactic_benign_share": 0.0,
+      "p50_ms": 262.8,
+      "p90_ms": 329.9,
+      "mean_ms": 276.1
+    },
+    "development": {
+      "split": "zeroshot-development",
+      "n_windows": 55,
+      "acc": {
+        "tactic": 0.0,
+        "urgent": 0.1636,
+        "severity": 0.6545,
+        "action": 0.1636
+      },
+      "exact": 0.0,
+      "attack_benign": {
+        "n_benign": 37,
+        "n_attack": 18,
+        "benign_share": 0.6727,
+        "exact_benign": 0.0,
+        "exact_attack": 0.0,
+        "tactic_acc_benign": 0.0,
+        "tactic_acc_attack": 0.0
+      },
+      "tactic_ece15_eqfreq": {
+        "raw_from_selected_prob_post_native_cal": 0.3501
+      },
+      "pred_tactic_top": [
+        [
+          "reconnaissance",
+          55
+        ]
+      ],
+      "pred_tactic_benign_share": 0.0,
+      "p50_ms": 313.5,
+      "p90_ms": 409.1,
+      "mean_ms": 340.7
+    }
+  },
+  "zero_shot_published": {
+    "weights": "heman10x/rlcd-modernbert-151m published v2 (sha256 verified)",
+    "runner": "code/eval/run_verdict_ft.py (calibrator=None, raw probs, PyTorch fp32 CPU 36 threads, nice -n 10)",
+    "methodB": {
+      "T": 4.0,
+      "fit": {
+        "aggregation": "micro",
+        "points": 121
+      },
+      "fit_split": "zsv2 calibration (220 rows, micro-NLL)"
+    },
+    "splits": {
+      "development": {
+        "split": "zsv2-development",
+        "n_windows": 55,
+        "acc": {
+          "tactic": 0.0182,
+          "urgent": 0.7636,
+          "severity": 0.6727,
+          "action": 0.1636
+        },
+        "exact": 0.0,
+        "attack_benign": {
+          "n_benign": 37,
+          "n_attack": 18,
+          "benign_share": 0.6727,
+          "exact_benign": 0.0,
+          "exact_attack": 0.0,
+          "tactic_acc_benign": 0.027,
+          "tactic_acc_attack": 0.0
+        },
+        "tactic_ece15_eqfreq": {
+          "raw": 0.6485,
+          "tempered_methodB": 0.2042
+        },
+        "pred_tactic_top": [
+          [
+            "command_and_control",
+            23
+          ],
+          [
+            "__insufficient_evidence__",
+            22
+          ],
+          [
+            "reconnaissance",
+            8
+          ]
+        ],
+        "pred_tactic_benign_share": 0.0364,
+        "p50_ms": 351.3,
+        "p90_ms": 379.1,
+        "mean_ms": 349.2,
+        "nll": {
+          "raw": 3.1543,
+          "tempered_methodB": 1.9279
+        }
+      },
+      "test": {
+        "split": "zsv2-test",
+        "n_windows": 439,
+        "acc": {
+          "tactic": 0.0,
+          "urgent": 0.7677,
+          "severity": 0.6811,
+          "action": 0.1367
+        },
+        "exact": 0.0,
+        "attack_benign": {
+          "n_benign": 299,
+          "n_attack": 140,
+          "benign_share": 0.6811,
+          "exact_benign": 0.0,
+          "exact_attack": 0.0,
+          "tactic_acc_benign": 0.0,
+          "tactic_acc_attack": 0.0
+        },
+        "tactic_ece15_eqfreq": {
+          "raw": 0.6907,
+          "tempered_methodB": 0.2141
+        },
+        "pred_tactic_top": [
+          [
+            "command_and_control",
+            211
+          ],
+          [
+            "__insufficient_evidence__",
+            178
+          ],
+          [
+            "reconnaissance",
+            39
+          ]
+        ],
+        "pred_tactic_benign_share": 0.0228,
+        "p50_ms": 274.4,
+        "p90_ms": 314.7,
+        "mean_ms": 278.3,
+        "nll": {
+          "raw": 3.076,
+          "tempered_methodB": 1.9161
+        }
+      },
+      "calibration": {
+        "split": "zsv2-calibration",
+        "n_windows": 55,
+        "acc": {
+          "tactic": 0.0,
+          "urgent": 0.8545,
+          "severity": 0.7818,
+          "action": 0.0727
+        },
+        "exact": 0.0,
+        "attack_benign": {
+          "n_benign": 43,
+          "n_attack": 12,
+          "benign_share": 0.7818,
+          "exact_benign": 0.0,
+          "exact_attack": 0.0,
+          "tactic_acc_benign": 0.0,
+          "tactic_acc_attack": 0.0
+        },
+        "tactic_ece15_eqfreq": {
+          "raw": 0.6573,
+          "tempered_methodB": 0.6573
+        },
+        "pred_tactic_top": [
+          [
+            "command_and_control",
+            25
+          ],
+          [
+            "reconnaissance",
+            15
+          ],
+          [
+            "__insufficient_evidence__",
+            13
+          ]
+        ],
+        "pred_tactic_benign_share": 0.0364,
+        "p50_ms": 284.1,
+        "p90_ms": 362.1,
+        "mean_ms": 294.5
+      }
+    },
+    "exact_bootstrap_test": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "samples": 1000,
+      "seed": 0,
+      "unit": "window"
+    },
+    "exact_bootstrap_dev": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "samples": 1000,
+      "seed": 0,
+      "unit": "window"
+    }
+  }
+}

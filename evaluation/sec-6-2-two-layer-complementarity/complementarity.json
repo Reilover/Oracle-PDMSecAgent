@@ -1,0 +1,36 @@
+{
+ "source": "test 439 窗×4 题；dev choice 任务 raw 温度",
+ "phi_laya_kev4b": {
+  "n": 1756,
+  "err_A": 0.28,
+  "err_B": 0.212,
+  "phi": 0.513,
+  "both_wrong": 0.154,
+  "P_B_wrong_given_A_wrong": 0.549,
+  "B_corrects_A_share": 0.451
+ },
+ "phi_laya_kev08": {
+  "n": 1756,
+  "err_A": 0.28,
+  "err_B": 0.263,
+  "phi": 0.655,
+  "both_wrong": 0.203,
+  "P_B_wrong_given_A_wrong": 0.726,
+  "B_corrects_A_share": 0.274
+ },
+ "phi_kev08_kev4b": {
+  "n": 1756,
+  "err_A": 0.263,
+  "err_B": 0.212,
+  "phi": 0.711,
+  "both_wrong": 0.184,
+  "P_B_wrong_given_A_wrong": 0.699,
+  "B_corrects_A_share": 0.301
+ },
+ "dev_choice_ece_raw": {
+  "Kev-4B": 0.21,
+  "Kev-0.8B": 0.264
+ },
+ "laya_dev_choice_ece_rlcd_native": 0.123,
+ "note": "φ 为错误指示变量的皮尔逊相关（φ 系数）；B_corrects_A_share = 1 − P(both wrong | A wrong)"
+}

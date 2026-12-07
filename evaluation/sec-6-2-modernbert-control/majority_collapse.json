@@ -1,0 +1,138 @@
+{
+ "_source": "T6-MAJORITY-COLLAPSE：非 PDM 对照（ModernBERT 四头 CE 分类器）是否塌缩到多数类。",
+ "_estimator": "window-level exact over four questions; benign = tactic label benign; attack = tactic label != benign",
+ "trivial_test": {
+  "n": 439,
+  "n_benign": 299,
+  "n_attack": 140,
+  "exact_all": 0.6811,
+  "exact_benign": 1.0,
+  "exact_attack": 0.0,
+  "tactic_attack": 0.0,
+  "benign_share": 0.6811,
+  "majority_labels": {
+   "tactic": "benign",
+   "urgent": "False",
+   "severity": "0",
+   "action": "no_action"
+  }
+ },
+ "trivial_development": {
+  "n": 55,
+  "n_benign": 37,
+  "n_attack": 18,
+  "exact_all": 0.6727,
+  "exact_benign": 1.0,
+  "exact_attack": 0.0,
+  "tactic_attack": 0.0,
+  "benign_share": 0.6727,
+  "majority_labels": {
+   "tactic": "benign",
+   "urgent": "False",
+   "severity": "0",
+   "action": "no_action"
+  }
+ },
+ "modernbert_ce_test": {
+  "n": 439,
+  "n_benign": 299,
+  "n_attack": 140,
+  "exact_all": 0.6811,
+  "exact_benign": 1.0,
+  "exact_attack": 0.0,
+  "tactic_attack": 0.0,
+  "benign_share": 0.6811,
+  "pred_benign_share": 0.9772,
+  "pred_benign_n": 429
+ },
+ "modernbert_ce_development": {
+  "n": 55,
+  "n_benign": 37,
+  "n_attack": 18,
+  "exact_all": 0.6727,
+  "exact_benign": 1.0,
+  "exact_attack": 0.0,
+  "tactic_attack": 0.0556,
+  "benign_share": 0.6727,
+  "pred_benign_share": 0.9818,
+  "pred_benign_n": 54
+ },
+ "modernbert_weighted_1ep_test": {
+  "n": 439,
+  "n_benign": 299,
+  "n_attack": 140,
+  "exact_all": 0.6515,
+  "exact_benign": 0.9465,
+  "exact_attack": 0.0214,
+  "tactic_attack": 0.1143,
+  "benign_share": 0.6811,
+  "pred_benign_share": 0.9408,
+  "pred_benign_n": 413
+ },
+ "modernbert_weighted_1ep_development": {
+  "n": 55,
+  "n_benign": 37,
+  "n_attack": 18,
+  "exact_all": 0.6,
+  "exact_benign": 0.8919,
+  "exact_attack": 0.0,
+  "tactic_attack": 0.1111,
+  "benign_share": 0.6727,
+  "pred_benign_share": 0.9273,
+  "pred_benign_n": 51
+ },
+ "modernbert_weighted_3ep_test": {
+  "n": 439,
+  "n_benign": 299,
+  "n_attack": 140,
+  "exact_all": 0.0,
+  "exact_benign": 0.0,
+  "exact_attack": 0.0,
+  "tactic_attack": 0.1071,
+  "benign_share": 0.6811,
+  "pred_benign_share": 0.0,
+  "pred_benign_n": 0
+ },
+ "modernbert_weighted_3ep_development": {
+  "n": 55,
+  "n_benign": 37,
+  "n_attack": 18,
+  "exact_all": 0.0,
+  "exact_benign": 0.0,
+  "exact_attack": 0.0,
+  "tactic_attack": 0.0556,
+  "benign_share": 0.6727,
+  "pred_benign_share": 0.0,
+  "pred_benign_n": 0
+ },
+ "oracle_kev4b_test": {
+  "n": 439,
+  "n_benign": 299,
+  "n_attack": 140,
+  "exact_all": 0.6287,
+  "exact_benign": 0.8462,
+  "exact_attack": 0.1643,
+  "tactic_attack": 0.7214,
+  "benign_share": 0.6811
+ },
+ "oracle_kev08_test": {
+  "n": 439,
+  "n_benign": 299,
+  "n_attack": 140,
+  "exact_all": 0.5945,
+  "exact_benign": 0.806,
+  "exact_attack": 0.1429,
+  "tactic_attack": 0.4714,
+  "benign_share": 0.6811
+ },
+ "oracle_laya_test": {
+  "n": 439,
+  "n_benign": 299,
+  "n_attack": 140,
+  "exact_all": 0.5216,
+  "exact_benign": 0.7291,
+  "exact_attack": 0.0786,
+  "tactic_attack": 0.3929,
+  "benign_share": 0.6811
+ }
+}
